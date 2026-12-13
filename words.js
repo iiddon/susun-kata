@@ -1,6 +1,6 @@
 /* Bank soal Susun Kata: 12 topik: Mudah (anak SD) 30 kata, Sedang 20, Sulit 20.
    Format baris: KATA|Arti|cara baca|Contoh kalimat|Arti kalimat|emoji (opsional)
-   @id|Nama topik|warna   #1 Mudah, #2 Sedang, #3 Sulit */
+   @id|Nama topik|warna|sd (opsional: kategori Anak SD, satu daftar kata)   #1 Mudah, #2 Sedang, #3 Sulit */
 window.WORDS_RAW = `
 @perjalanan|Perjalanan|#3BB273
 #1
@@ -890,4 +890,224 @@ GAS STATION|Pom bensin|ges stey-syen|Stop at the next gas station.|Berhenti di p
 FOOTBRIDGE|Jembatan penyeberangan|fut-brij|Use the footbridge to cross the road.|Pakai jembatan penyeberangan untuk menyeberang.|
 ROUNDABOUT|Bundaran|raund-e-baut|Take the second exit at the roundabout.|Ambil jalan keluar kedua di bundaran.|
 CONSTRUCTION|Pembangunan|ken-strak-syen|There is road construction ahead.|Ada pembangunan jalan di depan.|🚧
+@sd-angka|Angka|#F2613F|sd
+#1
+ZERO|Nol|zi-ro|Zero is a round number.|Nol adalah angka bulat.|0️⃣
+ONE|Satu|wan|I have one nose.|Aku punya satu hidung.|1️⃣
+TWO|Dua|tuu|I have two hands.|Aku punya dua tangan.|2️⃣
+THREE|Tiga|thrii|Three red apples.|Tiga apel merah.|3️⃣
+FOUR|Empat|for|A dog has four legs.|Anjing punya empat kaki.|4️⃣
+FIVE|Lima|faiv|I have five fingers.|Aku punya lima jari.|5️⃣
+SIX|Enam|siks|I am six.|Umurku enam tahun.|6️⃣
+SEVEN|Tujuh|se-ven|Seven days in a week.|Ada tujuh hari dalam seminggu.|7️⃣
+EIGHT|Delapan|eyt|An octopus has eight arms.|Gurita punya delapan lengan.|8️⃣
+NINE|Sembilan|nain|Nine little stars.|Sembilan bintang kecil.|9️⃣
+TEN|Sepuluh|ten|I have ten toes.|Aku punya sepuluh jari kaki.|🔟
+ELEVEN|Sebelas|i-le-ven|I have eleven marbles.|Aku punya sebelas kelereng.|
+TWELVE|Dua belas|twelv|A year has twelve months.|Satu tahun ada dua belas bulan.|
+TWENTY|Dua puluh|twen-ti|There are twenty kids in my class.|Ada dua puluh anak di kelasku.|
+MANY|Banyak|me-ni|I have many toys.|Aku punya banyak mainan.|🎈
+MORE|Lebih banyak|mor|I want more milk.|Aku mau susu lagi.|➕
+LESS|Lebih sedikit|les|Three is less than five.|Tiga lebih sedikit dari lima.|➖
+HALF|Setengah|haaf|Half of the cake is gone.|Setengah kuenya sudah habis.|🌗
+ADD|Menambah|ed|Add one more.|Tambah satu lagi.|🧮
+COUNT|Menghitung|kaunt|Let's count the birds.|Ayo hitung burungnya.|🔢
+@sd-warna|Warna|#7C5CDB|sd
+#1
+RED|Merah|red|The apple is red.|Apelnya merah.|🟥
+BLUE|Biru|bluu|The sky is blue.|Langitnya biru.|🟦
+GREEN|Hijau|griin|The grass is green.|Rumputnya hijau.|🟩
+YELLOW|Kuning|ye-lou|The banana is yellow.|Pisangnya kuning.|🟨
+PINK|Merah muda|pingk|My bag is pink.|Tasku merah muda.|🩷
+BLACK|Hitam|blek|The cat is black.|Kucingnya hitam.|⬛
+WHITE|Putih|wait|Milk is white.|Susu berwarna putih.|⬜
+BROWN|Cokelat|braun|The bear is brown.|Beruangnya cokelat.|🟫
+GRAY|Abu-abu|grey|The cloud is gray.|Awannya abu-abu.|🩶
+ORANGE|Oranye|o-renj|The carrot is orange.|Wortelnya oranye.|🟧
+PURPLE|Ungu|per-pel|The grapes are purple.|Anggurnya ungu.|🟪
+GOLD|Emas|gould|The star is gold.|Bintangnya berwarna emas.|🥇
+SILVER|Perak|sil-ver|The spoon is silver.|Sendoknya berwarna perak.|🥈
+COLOR|Warna|ka-ler|What color is it?|Apa warnanya?|🎨
+RAINBOW|Pelangi|reyn-bou|A rainbow has many colors.|Pelangi punya banyak warna.|🌈
+DARK|Gelap|dark|The room is dark.|Kamarnya gelap.|🌑
+PAINT|Cat|peynt|I paint a flower.|Aku melukis bunga.|🖌️
+CRAYON|Krayon|krey-on|My crayon is blue.|Krayonku biru.|🖍️
+DOT|Titik|dot|Draw a red dot.|Gambar titik merah.|🔴
+BRIGHT|Terang|brait|The sun is bright.|Mataharinya terang.|🔆
+@sd-hewan|Hewan|#2E8B57|sd
+#1
+CAT|Kucing|ket|The cat says meow.|Kucing berbunyi meong.|🐱
+DOG|Anjing|dog|The dog says woof.|Anjing berbunyi guk guk.|🐶
+BIRD|Burung|berd|The bird can fly.|Burung bisa terbang.|🐦
+FISH|Ikan|fisy|The fish can swim.|Ikan bisa berenang.|🐟
+COW|Sapi|kau|The cow gives us milk.|Sapi memberi kita susu.|🐄
+GOAT|Kambing|gout|The goat eats grass.|Kambing makan rumput.|🐐
+DUCK|Bebek|dak|The duck says quack.|Bebek berbunyi kwek.|🦆
+HEN|Ayam betina|hen|The hen lays eggs.|Ayam betina bertelur.|🐔
+FROG|Katak|frog|The frog can jump.|Katak bisa melompat.|🐸
+BEE|Lebah|bii|The bee makes honey.|Lebah membuat madu.|🐝
+ANT|Semut|ent|The ant is small.|Semutnya kecil.|🐜
+LION|Singa|lai-en|The lion says roar.|Singa mengaum.|🦁
+TIGER|Harimau|tai-ger|The tiger has stripes.|Harimau punya belang.|🐯
+BEAR|Beruang|beer|The bear likes honey.|Beruang suka madu.|🐻
+HORSE|Kuda|hors|I ride a horse.|Aku naik kuda.|🐴
+SHEEP|Domba|syiip|The sheep is soft.|Dombanya lembut.|🐑
+MONKEY|Monyet|mang-ki|The monkey eats a banana.|Monyet makan pisang.|🐒
+RABBIT|Kelinci|re-bit|The rabbit has long ears.|Kelinci punya telinga panjang.|🐰
+OWL|Burung hantu|aul|The owl is awake at night.|Burung hantu bangun di malam hari.|🦉
+ELEPHANT|Gajah|e-le-fent|The elephant is very big.|Gajahnya sangat besar.|🐘
+@sd-buah|Buah & Sayur|#E5484D|sd
+#1
+APPLE|Apel|e-pel|I eat an apple.|Aku makan apel.|🍎
+BANANA|Pisang|be-ne-na|Monkeys like bananas.|Monyet suka pisang.|🍌
+MANGO|Mangga|meng-go|The mango is sweet.|Mangganya manis.|🥭
+GRAPE|Anggur|greyp|I like grapes.|Aku suka anggur.|🍇
+LEMON|Lemon|le-mon|The lemon is yellow.|Lemonnya kuning.|🍋
+MELON|Melon|me-lon|The melon is green.|Melonnya hijau.|🍈
+PEAR|Pir|peer|I have a pear.|Aku punya buah pir.|🍐
+KIWI|Kiwi|ki-wi|The kiwi is green inside.|Kiwi berwarna hijau di dalam.|🥝
+CHERRY|Ceri|ce-ri|The cherry is red.|Cerinya merah.|🍒
+PEACH|Persik|piic|The peach is soft.|Buah persiknya lembut.|🍑
+BERRY|Buah beri|be-ri|This berry is blue.|Buah beri ini biru.|🫐
+COCONUT|Kelapa|kou-ko-nat|I drink coconut water.|Aku minum air kelapa.|🥥
+CARROT|Wortel|ke-ret|Rabbits eat carrots.|Kelinci makan wortel.|🥕
+CORN|Jagung|korn|The corn is yellow.|Jagungnya kuning.|🌽
+TOMATO|Tomat|to-mey-to|The tomato is red.|Tomatnya merah.|🍅
+POTATO|Kentang|po-tey-to|I like fried potato.|Aku suka kentang goreng.|🥔
+ONION|Bawang|a-nyen|The onion makes me cry.|Bawang membuatku menangis.|🧅
+BEAN|Kacang buncis|biin|Green beans are good.|Buncis itu bagus untuk tubuh.|🫘
+CHILI|Cabai|ci-li|The chili is hot.|Cabainya pedas.|🌶️
+GARLIC|Bawang putih|gar-lik|Mom cuts the garlic.|Ibu memotong bawang putih.|🧄
+@sd-tubuh|Anggota Tubuh|#FF8C42|sd
+#1
+HEAD|Kepala|hed|Touch your head.|Sentuh kepalamu.|🙆
+HAIR|Rambut|heer|My hair is black.|Rambutku hitam.|💇
+EYE|Mata|ai|I see with my eyes.|Aku melihat dengan mata.|👁️
+EAR|Telinga|iir|I hear with my ears.|Aku mendengar dengan telinga.|👂
+NOSE|Hidung|nouz|I smell with my nose.|Aku mencium bau dengan hidung.|👃
+MOUTH|Mulut|mauth|I eat with my mouth.|Aku makan dengan mulut.|👄
+TEETH|Gigi|tiith|Brush your teeth.|Sikat gigimu.|🦷
+TONGUE|Lidah|tang|Show me your tongue.|Tunjukkan lidahmu.|👅
+LIPS|Bibir|lips|My lips are red.|Bibirku merah.|💋
+HAND|Tangan|hend|Clap your hands.|Tepuk tanganmu.|👏
+ARM|Lengan|arm|Raise your arm.|Angkat lenganmu.|💪
+LEG|Kaki|leg|I have two legs.|Aku punya dua kaki.|🦵
+FOOT|Telapak kaki|fut|Stamp your foot.|Hentakkan kakimu.|🦶
+FINGER|Jari tangan|fing-ger|Point with your finger.|Tunjuk dengan jarimu.|☝️
+TOE|Jari kaki|tou|Touch your toes.|Sentuh jari kakimu.|🦶
+KNEE|Lutut|nii|Bend your knees.|Tekuk lututmu.|🦵
+NECK|Leher|nek|The giraffe has a long neck.|Jerapah punya leher panjang.|🦒
+FACE|Wajah|feys|Wash your face.|Cuci wajahmu.|🙂
+BODY|Tubuh|bo-di|Move your body.|Gerakkan tubuhmu.|🕺
+TUMMY|Perut|ta-mi|My tummy is full.|Perutku kenyang.|🤰
+@sd-keluarga|Keluarga|#D9487A|sd
+#1
+MOM|Ibu|mom|I love my mom.|Aku sayang ibuku.|👩
+DAD|Ayah|ded|My dad is strong.|Ayahku kuat.|👨
+BABY|Bayi|bey-bi|The baby is cute.|Bayinya lucu.|👶
+SISTER|Saudara perempuan|sis-ter|My sister plays with me.|Kakak perempuanku bermain denganku.|👧
+BROTHER|Saudara laki-laki|bra-ther|My brother is tall.|Kakak laki-lakiku tinggi.|👦
+GRANDMA|Nenek|gren-ma|Grandma makes cake.|Nenek membuat kue.|👵
+GRANDPA|Kakek|gren-pa|Grandpa reads a book.|Kakek membaca buku.|👴
+UNCLE|Paman|ang-kel|My uncle has a car.|Pamanku punya mobil.|🧔
+AUNT|Bibi|aant|My aunt is kind.|Bibiku baik hati.|👩‍🦱
+COUSIN|Sepupu|ka-zen|My cousin is my friend.|Sepupuku adalah temanku.|🧒
+BOY|Anak laki-laki|boi|The boy is running.|Anak laki-laki itu berlari.|🏃‍♂️
+GIRL|Anak perempuan|gerl|The girl is singing.|Anak perempuan itu bernyanyi.|🎤
+MAN|Laki-laki dewasa|men|The man is a doctor.|Laki-laki itu seorang dokter.|🧑
+WOMAN|Perempuan dewasa|wu-men|The woman is a teacher.|Perempuan itu seorang guru.|👩‍🏫
+KID|Anak|kid|The kid is happy.|Anak itu senang.|🧒
+FRIEND|Teman|frend|You are my friend.|Kamu temanku.|🧑‍🤝‍🧑
+FAMILY|Keluarga|fe-mi-li|This is my family.|Ini keluargaku.|👨‍👩‍👧‍👦
+TWIN|Kembar|twin|They are twins.|Mereka kembar.|👯
+PET|Hewan peliharaan|pet|My pet is a cat.|Hewan peliharaanku seekor kucing.|🐕
+HUG|Pelukan|hag|Give Mom a hug.|Peluk Ibu.|🤗
+@sd-kelas|Benda di Kelas|#B88A00|sd
+#1
+BOOK|Buku|buk|Open your book.|Buka bukumu.|📖
+PEN|Pulpen|pen|I have a black pen.|Aku punya pulpen hitam.|🖊️
+PENCIL|Pensil|pen-sel|Write with a pencil.|Menulis dengan pensil.|✏️
+ERASER|Penghapus|i-rey-ser|I need an eraser.|Aku butuh penghapus.|
+RULER|Penggaris|ruu-ler|My ruler is long.|Penggarisku panjang.|📏
+BAG|Tas|beg|Put the book in your bag.|Masukkan buku ke tasmu.|🎒
+DESK|Meja|desk|My desk is clean.|Mejaku bersih.|
+CHAIR|Kursi|ceer|Sit on the chair.|Duduk di kursi.|🪑
+BOARD|Papan tulis|bord|The teacher writes on the board.|Guru menulis di papan tulis.|
+CHALK|Kapur|cok|The chalk is white.|Kapurnya putih.|
+PAPER|Kertas|pey-per|Draw on the paper.|Menggambar di kertas.|📄
+GLUE|Lem|gluu|Stick it with glue.|Tempel dengan lem.|
+SCISSORS|Gunting|si-zers|Cut the paper with scissors.|Potong kertas dengan gunting.|✂️
+CLOCK|Jam dinding|klok|The clock says ten.|Jamnya menunjukkan pukul sepuluh.|🕙
+MAP|Peta|mep|Look at the map.|Lihat petanya.|🗺️
+TEACHER|Guru|tii-cer|My teacher is kind.|Guruku baik hati.|🧑‍🏫
+BELL|Bel|bel|The bell rings.|Belnya berbunyi.|🔔
+GLOBE|Bola dunia|gloub|The globe is round.|Bola dunia itu bulat.|🌍
+BIN|Tempat sampah|bin|Put trash in the bin.|Buang sampah di tempat sampah.|🗑️
+WINDOW|Jendela|win-dou|Open the window.|Buka jendelanya.|🪟
+@sd-mainan|Mainan|#3BA3E8|sd
+#1
+BALL|Bola|bol|Throw the ball.|Lempar bolanya.|⚽
+DOLL|Boneka|dol|My doll has long hair.|Bonekaku berambut panjang.|🪆
+KITE|Layang-layang|kait|Fly the kite.|Terbangkan layang-layangnya.|🪁
+ROBOT|Robot|ro-bot|My robot can walk.|Robotku bisa berjalan.|🤖
+TEDDY|Boneka beruang|te-di|I sleep with my teddy.|Aku tidur dengan boneka beruangku.|🧸
+YOYO|Yoyo|yo-yo|I play with a yoyo.|Aku bermain yoyo.|🪀
+TOP|Gasing|top|The top spins fast.|Gasingnya berputar cepat.|
+DRUM|Drum|dram|Bang the drum.|Pukul drumnya.|🥁
+PUZZLE|Teka-teki|pa-zel|I finish the puzzle.|Aku menyelesaikan teka-teki.|🧩
+BIKE|Sepeda|baik|I ride my bike.|Aku naik sepeda.|🚲
+BALLOON|Balon|be-luun|The balloon is red.|Balonnya merah.|🎈
+SLIDE|Perosotan|slaid|I go down the slide.|Aku meluncur di perosotan.|🛝
+SWING|Ayunan|swing|I like the swing.|Aku suka ayunan.|
+GAME|Permainan|geym|Let's play a game.|Ayo main permainan.|🎮
+MARBLE|Kelereng|mar-bel|I have a blue marble.|Aku punya kelereng biru.|
+TOY|Mainan|toi|This is my toy.|Ini mainanku.|🪅
+TRUCK|Truk mainan|trak|My truck is yellow.|Truk mainanku kuning.|🚚
+BUBBLE|Gelembung|ba-bel|Blow a bubble.|Tiup gelembungnya.|🫧
+DICE|Dadu|dais|Roll the dice.|Lempar dadunya.|🎲
+PLANE|Pesawat mainan|pleyn|My toy plane can fly.|Pesawat mainanku bisa terbang.|✈️
+@sd-bentuk|Bentuk & Ukuran|#0E7C86|sd
+#1
+CIRCLE|Lingkaran|ser-kel|The sun is a circle.|Matahari berbentuk lingkaran.|⭕
+SQUARE|Persegi|skweer|The box is a square.|Kotaknya berbentuk persegi.|🟦
+TRIANGLE|Segitiga|trai-eng-gel|The roof is a triangle.|Atapnya berbentuk segitiga.|🔺
+STAR|Bintang|star|Draw a star.|Gambar bintang.|⭐
+HEART|Hati|hart|I draw a heart.|Aku menggambar hati.|❤️
+OVAL|Oval|ou-vel|An egg is an oval.|Telur berbentuk oval.|🥚
+LINE|Garis|lain|Draw a long line.|Gambar garis panjang.|📏
+CUBE|Kubus|kyuub|The dice is a cube.|Dadu berbentuk kubus.|🧊
+DIAMOND|Belah ketupat|dai-mond|The kite is a diamond.|Layang-layangnya berbentuk belah ketupat.|🔷
+BIG|Besar|big|The elephant is big.|Gajahnya besar.|🐘
+SMALL|Kecil|smol|The ant is small.|Semutnya kecil.|🐜
+LONG|Panjang|long|The snake is long.|Ularnya panjang.|🐍
+SHORT|Pendek|syort|The pencil is short.|Pensilnya pendek.|✏️
+TALL|Tinggi|tol|The giraffe is tall.|Jerapahnya tinggi.|🦒
+ROUND|Bulat|raund|The ball is round.|Bolanya bulat.|⚽
+THIN|Tipis / kurus|thin|The paper is thin.|Kertasnya tipis.|📄
+WIDE|Lebar|waid|The river is wide.|Sungainya lebar.|🏞️
+UP|Atas|ap|Look up!|Lihat ke atas!|⬆️
+DOWN|Bawah|daun|Sit down, please.|Silakan duduk.|⬇️
+NEXT|Sebelah|nekst|Sit next to me.|Duduk di sebelahku.|👫
+@sd-hari|Hari & Bulan|#5C6B7A|sd
+#1
+MONDAY|Senin|man-dey|I go to school on Monday.|Aku sekolah hari Senin.|📅
+TUESDAY|Selasa|tyuuz-dey|Tuesday is a busy day.|Selasa hari yang sibuk.|
+WEDNESDAY|Rabu|wenz-dey|We swim on Wednesday.|Kami berenang hari Rabu.|🏊
+THURSDAY|Kamis|therz-dey|Art class is on Thursday.|Kelas menggambar hari Kamis.|🎨
+FRIDAY|Jumat|frai-dey|Friday is fun.|Hari Jumat itu seru.|🎉
+SATURDAY|Sabtu|se-ter-dey|We play on Saturday.|Kami bermain hari Sabtu.|⚽
+SUNDAY|Minggu|san-dey|We rest on Sunday.|Kami istirahat hari Minggu.|😴
+JANUARY|Januari|je-nyu-e-ri|The year starts in January.|Tahun dimulai bulan Januari.|🎆
+FEBRUARY|Februari|feb-ru-e-ri|February is a short month.|Februari bulan yang pendek.|
+MARCH|Maret|marc|My birthday is in March.|Ulang tahunku bulan Maret.|🎂
+APRIL|April|ey-pril|It rains in April.|Hujan turun di bulan April.|🌧️
+MAY|Mei|mey|School ends in May.|Sekolah selesai bulan Mei.|
+JUNE|Juni|juun|We have a holiday in June.|Kami libur di bulan Juni.|🏖️
+JULY|Juli|ju-lai|July is a sunny month.|Juli bulan yang cerah.|☀️
+AUGUST|Agustus|o-gast|We have a flag ceremony in August.|Kami upacara bendera di bulan Agustus.|🇮🇩
+SEPTEMBER|September|sep-tem-ber|September comes after August.|September datang setelah Agustus.|
+OCTOBER|Oktober|ok-tou-ber|October has 31 days.|Oktober punya 31 hari.|
+NOVEMBER|November|no-vem-ber|It is rainy in November.|Bulan November sering hujan.|☔
+DECEMBER|Desember|di-sem-ber|December is the last month.|Desember adalah bulan terakhir.|🎄
+TODAY|Hari ini|tu-dey|Today is my birthday!|Hari ini ulang tahunku!|🥳
 `;

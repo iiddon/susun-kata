@@ -1,7 +1,7 @@
 /* Susun Kata — game edukasi bahasa Inggris */
 (function () {
   'use strict';
-  const VERSION = 2, VDATE = '13 Des 2026';
+  const VERSION = 3, VDATE = '13 Des 2026';
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const clone = (o) => JSON.parse(JSON.stringify(o));
@@ -32,6 +32,7 @@
     book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>',
     lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
     fire: '<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg>',
+    kid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/><path d="M9 3.8c1-1 2-1.3 3-1.3"/></svg>',
     auto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>'
   };
   const OWL = '<svg viewBox="0 0 100 100" role="img" aria-label="Ollie si burung hantu"><ellipse cx="50" cy="58" rx="34" ry="36" fill="#9C6B4E"/><path d="M22 32 L28 12 L42 26 Z" fill="#9C6B4E"/><path d="M78 32 L72 12 L58 26 Z" fill="#9C6B4E"/><ellipse cx="50" cy="70" rx="20" ry="21" fill="#FFE3C2"/><circle cx="37" cy="45" r="13" fill="#fff"/><circle cx="63" cy="45" r="13" fill="#fff"/><circle cx="39" cy="46" r="6" fill="#2B2D42"/><circle cx="61" cy="46" r="6" fill="#2B2D42"/><circle cx="41" cy="44" r="2" fill="#fff"/><circle cx="63" cy="44" r="2" fill="#fff"/><path d="M45 56 L55 56 L50 64 Z" fill="#FF9F43"/></svg>';
@@ -51,12 +52,13 @@
   };
 
   /* ---------- Bank soal ---------- */
-  const TOPICS = [], WORDS = {}, BY = {};
+  const TOPICS = [], KIDS = [], ALLT = [], WORDS = {}, BY = {};
+  const KIDS_ICON = { 'sd-angka': '🔢', 'sd-warna': '🎨', 'sd-hewan': '🐶', 'sd-buah': '🍎', 'sd-tubuh': '🙋', 'sd-keluarga': '👨‍👩‍👧', 'sd-kelas': '🏫', 'sd-mainan': '🧸', 'sd-bentuk': '🔺', 'sd-hari': '📅' };
   (function parse() {
     let t = null, lvl = 0;
     window.WORDS_RAW.split('\n').forEach((line) => {
       line = line.trim(); if (!line) return;
-      if (line[0] === '@') { const p = line.slice(1).split('|'); t = { id: p[0], name: p[1], color: p[2] }; TOPICS.push(t); BY[t.id] = [[], [], []]; return; }
+      if (line[0] === '@') { const p = line.slice(1).split('|'); t = { id: p[0], name: p[1], color: p[2], kids: p[3] === 'sd' }; ALLT.push(t); (t.kids ? KIDS : TOPICS).push(t); BY[t.id] = [[], [], []]; return; }
       if (line[0] === '#') { lvl = (+line[1]) - 1; return; }
       const p = line.split('|');
       const w = { key: t.id + ':' + p[0], topic: t.id, lvl, en: p[0], id: p[1], say: p[2], sen: p[3], arti: p[4], emo: p[5] || '' };
@@ -64,7 +66,8 @@
     });
   })();
   const ALL = Object.keys(WORDS);
-  const topicOf = (id) => TOPICS.find((t) => t.id === id);
+  const topicOf = (id) => ALLT.find((t) => t.id === id);
+  const lvName = (w) => topicOf(w.topic).kids ? 'Anak SD' : LEVELS[w.lvl];
 
   /* ---------- Penyimpanan ---------- */
   const KEY = 'susunkata-v1';
@@ -266,7 +269,7 @@
 
   /* ---------- Navigasi ---------- */
   let cur = 'home', pendingReload = false;
-  const NAVS = ['home', 'topics', 'kamus', 'tema', 'atur'];
+  const NAVS = ['home', 'topics', 'kids', 'kamus', 'tema', 'atur'];
   function go(name, opt) {
     opt = opt || {};
     const prev = cur; cur = name;
@@ -313,7 +316,7 @@
       '<div class="duo"><button class="card mini" id="daily"><span class="h"><span style="color:var(--accent)">' + I.cal + '</span>Tantangan Harian</span><span class="d">' + (dDone ? 'Selesai! Kembali besok ya.' : '5 soal campuran · +5 ' + esc(TH.point)) + '</span></button>' +
       '<button class="card mini" id="review"><span class="h"><span style="color:var(--accent)">' + I.repeat + '</span>Ulangi Kata Sulit</span><span class="d">' + (rev ? rev + ' kata menunggu' : 'Belum ada, hebat!') + '</span></button></div>' +
       '<button class="card mini" id="kamusCard"><span class="h"><span style="color:var(--accent)">' + I.book + '</span><span class="grow">Kosakata dikuasai</span><span style="font-weight:900">' + kc + ' / ' + ALL.length + '</span></span><span class="bar"><i style="width:' + (kc / ALL.length * 100).toFixed(1) + '%"></i></span></button>' +
-      '<button class="btn second" id="toTopics" style="width:100%">Pilih topik lain (12 topik)</button>' +
+      '<div class="row"><button class="btn kidsBtn grow" id="toKids"><span style="width:22px;height:22px;display:inline-block">' + I.kid + '</span>Anak SD</button><button class="btn second grow" id="toTopics">Topik lain</button></div>' +
       '<div class="tmini"><div class="sub" style="color:var(--text);font-weight:900;font-size:16px">Pilih Topik · ' + LEVELS[S.level] + '</div><div class="topics">' + TOPICS.map(topicBtn).join('') + '</div></div>' +
       '</div></div></div>';
     $$('[data-lv]', el).forEach((b) => b.addEventListener('click', () => { S.level = +b.dataset.lv; save(); renderHome(el); }));
@@ -322,10 +325,19 @@
     $('#review', el).addEventListener('click', () => { if (!S.review.length) { showToast('Belum ada kata sulit. Pertahankan!'); return; } confirmReplace(() => newSession('review')); });
     $('#kamusCard', el).addEventListener('click', () => go('kamus'));
     $('#toTopics', el).addEventListener('click', () => go('topics'));
+    $('#toKids', el).addEventListener('click', () => go('kids'));
     $$('[data-t]', el).forEach((b) => b.addEventListener('click', () => confirmReplace(() => newSession('topic', { topic: b.dataset.t }))));
   }
   function topicBtn(t) { const k = topicLevelKnown(t.id, S.level); return '<button class="card topic" data-t="' + t.id + '"><span class="row"><span class="ico" style="background:' + t.color + '"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' + TOPIC_ICON[t.id] + '</svg></span><span class="nm">' + esc(t.name) + '</span></span><span class="bar"><i style="width:' + (k / BY[t.id][S.level].length * 100) + '%;background:' + t.color + '"></i></span><span class="sub" style="color:inherit;opacity:.8;font-size:12px">' + k + ' / ' + BY[t.id][S.level].length + ' kata dikuasai</span></button>'; }
   function sessionName(ss) { return ss.kind === 'daily' ? 'Tantangan Harian' : ss.kind === 'review' ? 'Ulangi Kata Sulit' : topicOf(ss.topic).name; }
+
+  /* ---------- Anak SD ---------- */
+  function renderKids(el) {
+    el.innerHTML = '<div class="wrap"><div class="head"><button class="icon-btn" id="kdBack" aria-label="Kembali ke Beranda">' + I.back + '</button><div class="grow"><div class="ttl t">Anak SD</div><div class="sub">Kata pertama dalam bahasa Inggris · ' + KIDS.length + ' topik</div></div></div>' +
+      '<div class="scroll"><div class="topics kidsGrid">' + KIDS.map((t) => { const n = BY[t.id][0].length, k = BY[t.id][0].filter(known).length; return '<button class="card topic kid" data-kt="' + t.id + '"><span class="kemo" style="background:' + t.color + '26" aria-hidden="true">' + KIDS_ICON[t.id] + '</span><span class="nm">' + esc(t.name) + '</span><span class="bar"><i style="width:' + (k / n * 100) + '%;background:' + t.color + '"></i></span><span class="sub" style="color:inherit;opacity:.8;font-size:12px">' + k + ' / ' + n + ' kata</span></button>'; }).join('') + '</div></div></div>';
+    $('#kdBack', el).addEventListener('click', () => go('home'));
+    $$('[data-kt]', el).forEach((b) => b.addEventListener('click', () => confirmReplace(() => newSession('kids', { topic: b.dataset.kt }))));
+  }
   function confirmReplace(fn) {
     if (!S.session) { fn(); return; }
     openModal({ title: 'Mulai sesi baru?', text: 'Sesi ' + sessionName(S.session) + ' yang belum selesai akan diganti.', buttons: [{ label: 'Batal' }, { label: 'Mulai', cls: 'primary', act: fn }] });
@@ -342,8 +354,8 @@
   function newSession(kind, o) {
     o = o || {};
     let keys = [];
-    if (kind === 'topic') {
-      const pool = BY[o.topic][S.level];
+    if (kind === 'topic' || kind === 'kids') {
+      const pool = BY[o.topic][kind === 'kids' ? 0 : S.level];
       const rev = shuffle(pool.filter((k) => S.review.includes(k))).slice(0, 2);
       const fresh = shuffle(pool.filter((k) => !known(k) && !rev.includes(k)));
       const old = pool.filter((k) => known(k) && !rev.includes(k)).sort((a, b) => (S.prog[a].t || 0) - (S.prog[b].t || 0));
@@ -381,7 +393,7 @@
     const tc = topicOf(w.topic);
     const card = $('#mCard', el);
     card.innerHTML = '<div class="mcard materiGrid" style="display:flex;flex-direction:column;align-items:center;gap:8px">' +
-      '<div class="pic" style="background:' + tc.color + '22">' + (w.emo ? '<span aria-hidden="true">' + w.emo + '</span>' : '<span style="width:42%;height:60%;color:' + tc.color + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:100%;height:100%">' + TOPIC_ICON[w.topic] + '</svg></span>') + '</div>' +
+      '<div class="pic" style="background:' + tc.color + '22">' + (w.emo ? '<span aria-hidden="true">' + w.emo + '</span>' : KIDS_ICON[w.topic] ? '<span aria-hidden="true">' + KIDS_ICON[w.topic] + '</span>' : '<span style="width:42%;height:60%;color:' + tc.color + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:100%;height:100%">' + TOPIC_ICON[w.topic] + '</svg></span>') + '</div>' +
       '<div style="display:flex;flex-direction:column;align-items:center;gap:8px;width:100%"><div class="enword">' + esc(w.en) + '</div>' +
       '<div class="idword">dibaca: <b>' + esc(w.say) + '</b> · artinya <b>' + esc(w.id) + '</b></div>' +
       '<div class="row" style="width:100%"><button class="btn primary grow" id="mSpk">' + I.spk.replace('<svg', '<svg width="22" height="22"') + 'Dengar</button><button class="btn second grow" id="mSlow">' + I.slow.replace('<svg', '<svg width="22" height="22"') + 'Pelan</button></div>' +
@@ -418,7 +430,7 @@
     const blank = w.lvl > 0 ? blankSentence(w) : null;
     el.innerHTML = '<div class="wrap game">' +
       '<div class="gtop"><button class="icon-btn" id="gExit" aria-label="Keluar dari permainan">' + I.close + '</button>' +
-      '<div class="grow"><div style="font-weight:900;font-size:14px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Soal ' + (ss.idx + 1) + ' dari ' + ss.keys.length + ' · ' + esc(sessionName(ss)) + ' · ' + LEVELS[w.lvl] + '</div><div class="prog"><i style="width:' + (ss.idx / ss.keys.length * 100) + '%"></i></div></div>' +
+      '<div class="grow"><div style="font-weight:900;font-size:14px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Soal ' + (ss.idx + 1) + ' dari ' + ss.keys.length + ' · ' + esc(sessionName(ss)) + ' · ' + lvName(w) + '</div><div class="prog"><i style="width:' + (ss.idx / ss.keys.length * 100) + '%"></i></div></div>' +
       '<span class="pill">' + pointIcon() + '<span id="gStars">' + S.stars + '</span></span></div>' +
       '<div class="gameMain" id="gMain">' +
       '<div class="card clue"><div class="lab">TERJEMAHKAN KE BAHASA INGGRIS</div>' +
@@ -584,7 +596,7 @@
     p.t = Date.now();
     if (!first) { if (!S.review.includes(w.key)) S.review.push(w.key); }
     else S.review = S.review.filter((k) => k !== w.key);
-    S.recent.push(first); if (S.recent.length > 8) S.recent.shift();
+    if (ss.kind !== 'kids') { S.recent.push(first); if (S.recent.length > 8) S.recent.shift(); }
     S.stars += q.stars; S.starsTotal += q.stars;
     ss.results.push({ key: w.key, stars: q.stars, first, revealed });
     save();
@@ -631,7 +643,7 @@
       S.streak = { last: today(), count: S.streak.last === yesterday() ? S.streak.count + 1 : (S.streak.last === today() ? S.streak.count : 1) };
       dailyMsg = 'Tantangan harian selesai! +5 ' + TH.point + ' · ' + S.streak.count + ' hari beruntun';
     }
-    if (S.autoLevel && ss.kind !== 'review') {
+    if (S.autoLevel && ss.kind !== 'review' && ss.kind !== 'kids') {
       const r = S.recent;
       if (S.level < 2 && r.length >= 5 && r.slice(-5).every(Boolean)) { S.level++; S.recent = []; lvMsg = 'Kamu sering benar! Tingkat naik ke ' + LEVELS[S.level] + '.'; }
       else if (S.level > 0 && r.length >= 4 && r.slice(-4).filter((x) => !x).length >= 3) { S.level--; S.recent = []; lvMsg = 'Tingkat diturunkan ke ' + LEVELS[S.level] + ' supaya lebih nyaman. Nanti naik lagi!'; }
@@ -655,7 +667,7 @@
     $$('[data-say]', el).forEach((b) => b.addEventListener('click', () => speak(WORDS[b.dataset.say].en)));
     $('#sHome', el).addEventListener('click', () => go('home'));
     $('#sAgain', el).addEventListener('click', () => {
-      if (L.kind === 'topic') newSession('topic', { topic: L.topic });
+      if (L.kind === 'topic' || L.kind === 'kids') newSession(L.kind, { topic: L.topic });
       else if (L.kind === 'review') { if (S.review.length) newSession('review'); else { showToast('Semua kata sulit sudah dikuasai!'); go('home'); } }
       else go('topics');
     });
@@ -677,6 +689,7 @@
   function fillKamus() {
     const box = $('#kList'); if (!box) return;
     let keys = kTab === 'known' ? ALL.filter(known) : S.review.slice();
+    if (kTab === 'known') { const seen = new Set(); keys = keys.filter((k) => { const e = WORDS[k].en; if (seen.has(e)) return false; seen.add(e); return true; }); }
     const qy = kQuery.trim().toLowerCase();
     if (qy) keys = keys.filter((k) => WORDS[k].en.toLowerCase().includes(qy) || WORDS[k].id.toLowerCase().includes(qy));
     if (kTab === 'known') keys.sort((a, b) => WORDS[a].en.localeCompare(WORDS[b].en));
@@ -735,14 +748,14 @@
       '<button class="btn second" id="aTest" style="width:100%;margin-top:6px">' + I.spk.replace('<svg', '<svg width="20" height="20"') + 'Coba suara</button></div>' +
       '<div class="card">' + sw('autoLevel', 'Tingkat otomatis', 'Naik kalau sering benar, turun kalau sering salah') + sw('reduce', 'Kurangi gerakan', 'Matikan animasi latar dan efek') + '</div>' +
       '<div class="card"><div class="set"><div class="l"><b>Hapus progres</b><span>Poin, kata dikuasai, dan kata sulit dikosongkan. Tema dan pengaturan tetap.</span></div></div><button class="btn ghost" id="aReset" style="width:100%;color:var(--bad);border-color:var(--bad)">Hapus progres</button></div>' +
-      '<div class="ver">Susun Kata · versi ' + VERSION + ' (' + VDATE + ')<br>' + ALL.length + ' kata · 12 topik · 3 tingkat</div></div></div>';
+      '<div class="ver">Susun Kata · versi ' + VERSION + ' (' + VDATE + ')<br>' + ALL.length + ' kata · ' + TOPICS.length + ' topik × 3 tingkat · ' + KIDS.length + ' topik Anak SD</div></div></div>';
     $$('[data-sw]', el).forEach((b) => b.addEventListener('click', () => { const k = b.dataset.sw; S[k] = !S[k]; save(); b.classList.toggle('on', S[k]); b.setAttribute('aria-checked', S[k]); if (k === 'reduce') applyTheme(TH); }));
     $$('[data-mode]', el).forEach((b) => b.addEventListener('click', (e) => { S.mode = b.dataset.mode; save(); wipeTo(TH, e.clientX, e.clientY, () => renderAtur(el)); }));
     $('#aTest', el).addEventListener('click', () => { if (!S.voice) { showToast('Pengucapan sedang dimatikan'); return; } if (!('speechSynthesis' in window)) { showToast('Perangkat ini belum mendukung suara'); return; } speak('Hello! Let\'s learn English together.', { raw: true }); });
     $('#aReset', el).addEventListener('click', () => openModal({ title: 'Hapus semua progres?', text: 'Poin, kata yang dikuasai, kata sulit, dan hari beruntun akan dihapus. Ini tidak bisa dibatalkan.', buttons: [{ label: 'Batal' }, { label: 'Hapus', cls: 'primary', act: () => { Object.assign(S, { stars: 0, starsTotal: 0, prog: {}, review: [], recent: [], streak: { last: '', count: 0 }, daily: { date: '', done: false }, session: null, last: null, level: 1 }); save(); showToast('Progres dihapus'); renderAtur(el); } }] }));
   }
 
-  const RENDER = { home: renderHome, topics: renderTopics, materi: renderMateri, game: renderGame, summary: renderSummary, kamus: renderKamus, tema: renderTema, atur: renderAtur };
+  const RENDER = { kids: renderKids, home: renderHome, topics: renderTopics, materi: renderMateri, game: renderGame, summary: renderSummary, kamus: renderKamus, tema: renderTema, atur: renderAtur };
 
   /* ---------- Keyboard di laptop ---------- */
   addEventListener('keydown', (e) => {

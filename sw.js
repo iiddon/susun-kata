@@ -1,5 +1,5 @@
 /* Susun Kata service worker: network-first, cadangan offline */
-const CACHE = 'susunkata-v2';
+const CACHE = 'susunkata-v3';
 const CORE = ['./', 'index.html', 'app.js', 'words.js', 'themes.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'no-store' })))).catch(() => {}).then(() => self.skipWaiting()));
