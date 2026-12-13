@@ -1,7 +1,7 @@
 /* Susun Kata — game edukasi bahasa Inggris */
 (function () {
   'use strict';
-  const VERSION = 3, VDATE = '13 Des 2026';
+  const VERSION = 4, VDATE = '13 Des 2026';
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const clone = (o) => JSON.parse(JSON.stringify(o));
