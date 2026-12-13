@@ -1,14 +1,14 @@
 /* Susun Kata — game edukasi bahasa Inggris */
 (function () {
   'use strict';
-  const VERSION = 1, VDATE = '13 Des 2026';
+  const VERSION = 2, VDATE = '13 Des 2026';
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const clone = (o) => JSON.parse(JSON.stringify(o));
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const rnd = (a, b) => a + Math.random() * (b - a);
   const LEVELS = ['Mudah', 'Sedang', 'Sulit'];
-  const LEVEL_DESC = ['Kata 3–5 huruf, huruf pas, ada gambar.', 'Kata 6–8 huruf, 2 huruf pengecoh, kalimat contoh.', 'Kata atau frasa panjang, 3 pengecoh, tanpa gambar.'];
+  const LEVEL_DESC = ['Untuk anak SD: kata pendek, huruf pas, ada gambar.', 'Kata 6–8 huruf, 2 huruf pengecoh, kalimat contoh.', 'Kata atau frasa panjang, 3 pengecoh, tanpa gambar.'];
   const DECOYS = [0, 2, 3];
   const PER_SESSION = 5;
 
@@ -290,7 +290,7 @@
   const timeGreet = () => { const h = new Date().getHours(); return h < 4 ? 'Selamat malam' : h < 10 ? 'Selamat pagi' : h < 15 ? 'Selamat siang' : h < 18 ? 'Selamat sore' : 'Selamat malam'; };
   const pointIcon = () => '<span style="color:' + palette(TH).accent + '">' + shapeSvg(TH.spark) + '</span>';
   function topicLevelKnown(tid, lvl) { return BY[tid][lvl].filter(known).length; }
-  function suggestTopic() { let best = TOPICS[0], bs = 1e9; TOPICS.forEach((t) => { const k = topicLevelKnown(t.id, S.level); if (k < 20 && k < bs) { bs = k; best = t; } }); return best; }
+  function suggestTopic() { let best = TOPICS[0], bs = 1e9; TOPICS.forEach((t) => { const k = topicLevelKnown(t.id, S.level); if (k < BY[t.id][S.level].length && k < bs) { bs = k; best = t; } }); return best; }
 
   /* ---------- Beranda ---------- */
   function renderHome(el) {
@@ -324,7 +324,7 @@
     $('#toTopics', el).addEventListener('click', () => go('topics'));
     $$('[data-t]', el).forEach((b) => b.addEventListener('click', () => confirmReplace(() => newSession('topic', { topic: b.dataset.t }))));
   }
-  function topicBtn(t) { const k = topicLevelKnown(t.id, S.level); return '<button class="card topic" data-t="' + t.id + '"><span class="row"><span class="ico" style="background:' + t.color + '"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' + TOPIC_ICON[t.id] + '</svg></span><span class="nm">' + esc(t.name) + '</span></span><span class="bar"><i style="width:' + (k / 20 * 100) + '%;background:' + t.color + '"></i></span><span class="sub" style="color:inherit;opacity:.8;font-size:12px">' + k + ' / 20 kata dikuasai</span></button>'; }
+  function topicBtn(t) { const k = topicLevelKnown(t.id, S.level); return '<button class="card topic" data-t="' + t.id + '"><span class="row"><span class="ico" style="background:' + t.color + '"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' + TOPIC_ICON[t.id] + '</svg></span><span class="nm">' + esc(t.name) + '</span></span><span class="bar"><i style="width:' + (k / BY[t.id][S.level].length * 100) + '%;background:' + t.color + '"></i></span><span class="sub" style="color:inherit;opacity:.8;font-size:12px">' + k + ' / ' + BY[t.id][S.level].length + ' kata dikuasai</span></button>'; }
   function sessionName(ss) { return ss.kind === 'daily' ? 'Tantangan Harian' : ss.kind === 'review' ? 'Ulangi Kata Sulit' : topicOf(ss.topic).name; }
   function confirmReplace(fn) {
     if (!S.session) { fn(); return; }
@@ -333,7 +333,7 @@
 
   /* ---------- Topik ---------- */
   function renderTopics(el) {
-    el.innerHTML = '<div class="wrap"><div class="head"><div class="grow"><div class="ttl t">Pilih Topik</div><div class="sub">Tingkat ' + LEVELS[S.level] + ' · 20 kata per topik</div></div></div>' +
+    el.innerHTML = '<div class="wrap"><div class="head"><div class="grow"><div class="ttl t">Pilih Topik</div><div class="sub">Tingkat ' + LEVELS[S.level] + ' · ' + BY[TOPICS[0].id][S.level].length + ' kata per topik</div></div></div>' +
       '<div class="scroll"><div class="topics">' + TOPICS.map(topicBtn).join('') + '</div></div></div>';
     $$('[data-t]', el).forEach((b) => b.addEventListener('click', () => confirmReplace(() => newSession('topic', { topic: b.dataset.t }))));
   }
@@ -735,7 +735,7 @@
       '<button class="btn second" id="aTest" style="width:100%;margin-top:6px">' + I.spk.replace('<svg', '<svg width="20" height="20"') + 'Coba suara</button></div>' +
       '<div class="card">' + sw('autoLevel', 'Tingkat otomatis', 'Naik kalau sering benar, turun kalau sering salah') + sw('reduce', 'Kurangi gerakan', 'Matikan animasi latar dan efek') + '</div>' +
       '<div class="card"><div class="set"><div class="l"><b>Hapus progres</b><span>Poin, kata dikuasai, dan kata sulit dikosongkan. Tema dan pengaturan tetap.</span></div></div><button class="btn ghost" id="aReset" style="width:100%;color:var(--bad);border-color:var(--bad)">Hapus progres</button></div>' +
-      '<div class="ver">Susun Kata · versi ' + VERSION + ' (' + VDATE + ')<br>720 kata · 12 topik · 3 tingkat</div></div></div>';
+      '<div class="ver">Susun Kata · versi ' + VERSION + ' (' + VDATE + ')<br>' + ALL.length + ' kata · 12 topik · 3 tingkat</div></div></div>';
     $$('[data-sw]', el).forEach((b) => b.addEventListener('click', () => { const k = b.dataset.sw; S[k] = !S[k]; save(); b.classList.toggle('on', S[k]); b.setAttribute('aria-checked', S[k]); if (k === 'reduce') applyTheme(TH); }));
     $$('[data-mode]', el).forEach((b) => b.addEventListener('click', (e) => { S.mode = b.dataset.mode; save(); wipeTo(TH, e.clientX, e.clientY, () => renderAtur(el)); }));
     $('#aTest', el).addEventListener('click', () => { if (!S.voice) { showToast('Pengucapan sedang dimatikan'); return; } if (!('speechSynthesis' in window)) { showToast('Perangkat ini belum mendukung suara'); return; } speak('Hello! Let\'s learn English together.', { raw: true }); });

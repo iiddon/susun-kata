@@ -1,29 +1,39 @@
-/* Bank soal Susun Kata: 12 topik x 3 tingkat x 20 kata.
+/* Bank soal Susun Kata: 12 topik: Mudah (anak SD) 30 kata, Sedang 20, Sulit 20.
    Format baris: KATA|Arti|cara baca|Contoh kalimat|Arti kalimat|emoji (opsional)
    @id|Nama topik|warna   #1 Mudah, #2 Sedang, #3 Sulit */
 window.WORDS_RAW = `
 @perjalanan|Perjalanan|#3BB273
 #1
-BAG|Tas|beg|I packed my bag last night.|Aku mengemas tasku tadi malam.|👜
-TRAIN|Kereta|treyn|The train leaves at seven.|Kereta berangkat pukul tujuh.|🚆
-SHIP|Kapal|syip|The ship is very big.|Kapal itu sangat besar.|🚢
-MAP|Peta|mep|Let me check the map.|Biar aku cek petanya.|🗺️
-ROAD|Jalan raya|roud|This road is very long.|Jalan ini sangat panjang.|🛣️
-HOTEL|Hotel|ho-tel|Our hotel is near the beach.|Hotel kami dekat pantai.|🏨
-TAXI|Taksi|tek-si|We took a taxi to the station.|Kami naik taksi ke stasiun.|🚕
-BUS|Bus|bas|The bus is late again.|Busnya terlambat lagi.|🚌
-PLANE|Pesawat|pleyn|The plane is ready to fly.|Pesawat siap terbang.|✈️
-TRIP|Perjalanan singkat|trip|We had a fun trip to Bali.|Kami melakukan perjalanan seru ke Bali.|🧳
-VISA|Visa|vi-sa|You need a visa to enter.|Kamu perlu visa untuk masuk.|
-GATE|Gerbang|geyt|Please go to gate five.|Silakan menuju gerbang lima.|
-SEAT|Tempat duduk|siit|Is this seat free?|Apakah tempat duduk ini kosong?|💺
-TOUR|Tur|tur|The city tour starts at nine.|Tur kota dimulai pukul sembilan.|
-BOAT|Perahu|bout|We crossed the river by boat.|Kami menyeberangi sungai dengan perahu.|⛵
-CAR|Mobil|kar|My car is in the parking lot.|Mobilku ada di tempat parkir.|🚗
-BIKE|Sepeda|baik|I ride my bike to work.|Aku naik sepeda ke tempat kerja.|🚲
-TENT|Tenda|tent|We slept in a tent.|Kami tidur di tenda.|⛺
-EXIT|Pintu keluar|ek-sit|Where is the exit?|Di mana pintu keluarnya?|
-PORT|Pelabuhan|port|The ship arrived at the port.|Kapal tiba di pelabuhan.|⚓
+CAR|Mobil|kar|I see a red car.|Aku melihat mobil merah.|🚗
+BUS|Bus|bas|We go to school by bus.|Kami ke sekolah naik bus.|🚌
+BIKE|Sepeda|baik|I ride my bike.|Aku naik sepedaku.|🚲
+TRAIN|Kereta|treyn|The train is long.|Keretanya panjang.|🚆
+PLANE|Pesawat|pleyn|The plane can fly.|Pesawat bisa terbang.|✈️
+SHIP|Kapal|syip|The ship is big.|Kapalnya besar.|🚢
+BOAT|Perahu|bout|The boat is on the river.|Perahu ada di sungai.|🛶
+TAXI|Taksi|tek-si|The taxi is yellow.|Taksinya kuning.|🚕
+TRUCK|Truk|trak|The truck is very big.|Truknya sangat besar.|🚚
+VAN|Mobil van|ven|Dad drives a white van.|Ayah menyetir mobil van putih.|🚐
+ROAD|Jalan|roud|Look left and right on the road.|Lihat kiri dan kanan di jalan.|🛣️
+MAP|Peta|mep|Look at the map.|Lihat petanya.|🗺️
+BAG|Tas|beg|My bag is blue.|Tasku biru.|🎒
+TRIP|Jalan-jalan|trip|We go on a trip.|Kami pergi jalan-jalan.|🧳
+TENT|Tenda|tent|We sleep in a tent.|Kami tidur di tenda.|⛺
+SEAT|Kursi|siit|Sit on your seat.|Duduk di kursimu.|💺
+WHEEL|Roda|wiil|A bike has two wheels.|Sepeda punya dua roda.|🛞
+HELMET|Helm|hel-met|Wear your helmet.|Pakai helmmu.|⛑️
+ROCKET|Roket|ro-ket|The rocket goes up.|Roketnya naik ke atas.|🚀
+JEEP|Jip|jiip|The jeep goes up the hill.|Jip itu naik ke bukit.|🚙
+FLAG|Bendera|fleg|The ship has a flag.|Kapal itu punya bendera.|🚩
+HOTEL|Hotel|ho-tel|We stay at a hotel.|Kami menginap di hotel.|🏨
+PORT|Pelabuhan|port|The ship is at the port.|Kapal ada di pelabuhan.|⚓
+SAIL|Berlayar|seyl|The boat can sail.|Perahu bisa berlayar.|⛵
+FAST|Cepat|fast|The car is fast.|Mobilnya cepat.|💨
+SLOW|Lambat|slou|The bus is slow.|Busnya lambat.|🐢
+FLY|Terbang|flai|Birds can fly.|Burung bisa terbang.|🕊️
+DRIVE|Menyetir|draiv|Mom can drive a car.|Ibu bisa menyetir mobil.|🚘
+RIDE|Naik (kendaraan)|raid|I ride a horse.|Aku naik kuda.|🏇
+CAMP|Berkemah|kemp|We camp in the forest.|Kami berkemah di hutan.|🏕️
 #2
 LUGGAGE|Koper / bagasi|la-gij|Don't leave your luggage at the airport.|Jangan tinggalkan kopermu di bandara.|🧳
 UMBRELLA|Payung|am-bre-la|Bring an umbrella, it might rain.|Bawa payung, mungkin akan hujan.|☂️
@@ -68,26 +78,36 @@ CROSSROADS|Persimpangan jalan|kros-rouds|Turn left at the crossroads.|Belok kiri
 PASSPORT CONTROL|Pemeriksaan paspor|pas-port kon-trol|There was a long line at passport control.|Antrean di pemeriksaan paspor panjang sekali.|
 @dapur|Dapur & Makanan|#F2613F
 #1
-EGG|Telur|eg|I eat an egg every morning.|Aku makan telur setiap pagi.|🥚
-RICE|Nasi / beras|rais|Rice is our main food.|Nasi adalah makanan pokok kami.|🍚
-SALT|Garam|solt|Add a little salt.|Tambahkan sedikit garam.|🧂
-MILK|Susu|milk|The milk is in the fridge.|Susunya ada di kulkas.|🥛
-SOUP|Sup|sup|This soup is too hot.|Sup ini terlalu panas.|🍲
-CAKE|Kue|keyk|Mom made a chocolate cake.|Ibu membuat kue cokelat.|🍰
-SPOON|Sendok|spuun|Can I have a spoon?|Boleh minta sendok?|🥄
-FORK|Garpu|fork|Put the fork on the left.|Taruh garpu di sebelah kiri.|🍴
-KNIFE|Pisau|naif|Be careful with that knife.|Hati-hati dengan pisau itu.|🔪
-BREAD|Roti|bred|I bought fresh bread.|Aku membeli roti segar.|🍞
-MEAT|Daging|miit|We don't eat much meat.|Kami tidak banyak makan daging.|🥩
-FISH|Ikan|fisy|We had grilled fish for dinner.|Kami makan ikan bakar untuk makan malam.|🐟
-TEA|Teh|tii|Would you like some tea?|Mau teh?|🍵
-SUGAR|Gula|syu-ger|No sugar in my coffee, please.|Kopiku tanpa gula, ya.|
-OIL|Minyak|oil|Heat the oil in the pan.|Panaskan minyak di wajan.|
-BOWL|Mangkuk|boul|Pour the soup into a bowl.|Tuang supnya ke mangkuk.|🥣
-PLATE|Piring|pleyt|Wash your plate after eating.|Cuci piringmu setelah makan.|🍽️
-CORN|Jagung|korn|We grilled corn at night.|Kami membakar jagung di malam hari.|🌽
-HONEY|Madu|ha-ni|Honey is sweet and healthy.|Madu itu manis dan sehat.|🍯
-JUICE|Jus|juus|I'd like an orange juice.|Aku mau jus jeruk.|🧃
+EGG|Telur|eg|I eat an egg.|Aku makan telur.|🥚
+RICE|Nasi|rais|I eat rice every day.|Aku makan nasi setiap hari.|🍚
+MILK|Susu|milk|I drink milk.|Aku minum susu.|🥛
+CAKE|Kue|keyk|The cake is sweet.|Kuenya manis.|🍰
+BREAD|Roti|bred|I like bread.|Aku suka roti.|🍞
+FISH|Ikan|fisy|Mom cooks fish.|Ibu memasak ikan.|🐟
+TEA|Teh|tii|Grandma drinks tea.|Nenek minum teh.|🍵
+JUICE|Jus|juus|Apple juice, please.|Minta jus apel.|🧃
+SOUP|Sup|sup|The soup is hot.|Supnya panas.|🍲
+APPLE|Apel|e-pel|The apple is red.|Apelnya merah.|🍎
+MANGO|Mangga|meng-go|I like mango.|Aku suka mangga.|🥭
+GRAPE|Anggur|greyp|The grapes are purple.|Anggurnya ungu.|🍇
+LEMON|Lemon|le-mon|The lemon is sour.|Lemonnya asam.|🍋
+MELON|Melon|me-lon|The melon is big.|Melonnya besar.|🍈
+PEAR|Pir|peer|This pear is sweet.|Pir ini manis.|🍐
+CORN|Jagung|korn|I eat corn.|Aku makan jagung.|🌽
+HONEY|Madu|ha-ni|Bees make honey.|Lebah membuat madu.|🍯
+CANDY|Permen|ken-di|Don't eat too much candy.|Jangan makan permen terlalu banyak.|🍬
+PIZZA|Piza|pit-sa|We eat pizza.|Kami makan piza.|🍕
+SALT|Garam|solt|Add a little salt.|Tambah sedikit garam.|🧂
+SPOON|Sendok|spuun|I eat with a spoon.|Aku makan pakai sendok.|🥄
+FORK|Garpu|fork|This is a fork.|Ini garpu.|🍴
+CUP|Cangkir|kap|My cup is green.|Cangkirku hijau.|☕
+PLATE|Piring|pleyt|Wash your plate.|Cuci piringmu.|🍽️
+BOWL|Mangkuk|boul|A bowl of soup.|Semangkuk sup.|🥣
+PAN|Wajan|pen|Mom uses a pan.|Ibu memakai wajan.|🍳
+EAT|Makan|iit|Let's eat!|Ayo makan!|🍱
+YUMMY|Enak|ya-mi|This is yummy!|Ini enak!|😋
+SWEET|Manis|swiit|Candy is sweet.|Permen itu manis.|🍭
+NUT|Kacang|nat|The squirrel eats a nut.|Tupai makan kacang.|🥜
 #2
 KITCHEN|Dapur|ki-cen|Dad is cooking in the kitchen.|Ayah sedang memasak di dapur.|
 CHICKEN|Ayam|ci-ken|Fried chicken is my favorite.|Ayam goreng adalah favoritku.|🍗
@@ -132,26 +152,36 @@ VEGETARIAN|Vegetarian|ve-je-te-ri-an|My sister is a vegetarian.|Kakakku seorang 
 MICROWAVE|Oven microwave|mai-kro-weyv|Heat the soup in the microwave.|Panaskan sup di microwave.|
 @pekerjaan|Pekerjaan|#7C5CDB
 #1
-JOB|Pekerjaan|job|She found a new job.|Dia mendapat pekerjaan baru.|
-BOSS|Atasan|bos|My boss is very kind.|Atasanku sangat baik.|
-TEAM|Tim|tiim|Our team works well together.|Tim kami bekerja sama dengan baik.|
-CHEF|Koki|syef|The chef cooks delicious food.|Koki itu memasak makanan lezat.|🧑‍🍳
-NURSE|Perawat|ners|The nurse is very patient.|Perawat itu sangat sabar.|🧑‍⚕️
-PILOT|Pilot|pai-lot|The pilot flies the plane.|Pilot menerbangkan pesawat.|🧑‍✈️
-WAGE|Upah|weyj|The daily wage went up.|Upah harian naik.|
-TASK|Tugas|task|This task is easy.|Tugas ini mudah.|
-SHIFT|Giliran kerja|syift|I work the night shift.|Aku kerja giliran malam.|
-HIRE|Merekrut|hai-er|We want to hire two people.|Kami ingin merekrut dua orang.|
-QUIT|Berhenti (kerja)|kwit|He quit his job last month.|Dia berhenti dari pekerjaannya bulan lalu.|
-BAKER|Tukang roti|bey-ker|The baker wakes up early.|Tukang roti bangun pagi-pagi.|🥖
-JUDGE|Hakim|jaj|The judge listened carefully.|Hakim mendengarkan dengan saksama.|⚖️
-ACTOR|Aktor|ek-ter|He is a famous actor.|Dia aktor terkenal.|🎭
-GUARD|Penjaga|gard|The guard opens the gate.|Penjaga membuka gerbang.|💂
-CLERK|Pegawai|klerk|Ask the clerk for help.|Minta bantuan pegawai itu.|
-SALES|Penjualan|seyls|Our sales are higher this year.|Penjualan kami lebih tinggi tahun ini.|
-WORK|Bekerja|werk|I work from Monday to Friday.|Aku bekerja dari Senin sampai Jumat.|💼
-LEAVE|Cuti|liiv|I'm on leave next week.|Minggu depan aku cuti.|
-VET|Dokter hewan|vet|The vet checked my cat.|Dokter hewan memeriksa kucingku.|
+JOB|Pekerjaan|job|What is your dad's job?|Apa pekerjaan ayahmu?|💼
+WORK|Bekerja|werk|Mom works at a bank.|Ibu bekerja di bank.|🏢
+CHEF|Koki|syef|The chef cooks food.|Koki memasak makanan.|🧑‍🍳
+NURSE|Perawat|ners|The nurse is kind.|Perawat itu baik.|🧑‍⚕️
+PILOT|Pilot|pai-lot|The pilot flies a plane.|Pilot menerbangkan pesawat.|🧑‍✈️
+BAKER|Tukang roti|bey-ker|The baker makes bread.|Tukang roti membuat roti.|🥖
+VET|Dokter hewan|vet|The vet helps my cat.|Dokter hewan menolong kucingku.|🐾
+COOK|Memasak|kuk|I can cook rice.|Aku bisa memasak nasi.|🥘
+ACTOR|Aktor|ek-ter|He is an actor.|Dia seorang aktor.|🎭
+SINGER|Penyanyi|sing-er|She is a singer.|Dia seorang penyanyi.|🎙️
+ARTIST|Seniman|ar-tist|The artist paints a picture.|Seniman itu melukis gambar.|🧑‍🎨
+GUARD|Satpam|gard|The guard is at the gate.|Satpam ada di gerbang.|💂
+TEAM|Tim|tiim|We are a team.|Kami satu tim.|🤝
+HELP|Membantu|help|Can I help you?|Boleh aku bantu?|🙋
+FIX|Memperbaiki|fiks|Dad can fix my bike.|Ayah bisa memperbaiki sepedaku.|🔧
+TOOL|Alat|tuul|A hammer is a tool.|Palu adalah alat.|🛠️
+BUILD|Membangun|bild|They build a house.|Mereka membangun rumah.|🏗️
+PAINT|Mengecat|peynt|Let's paint the wall.|Ayo kita cat dindingnya.|🖌️
+PLANT|Menanam|plant|The farmer plants rice.|Petani menanam padi.|🌱
+KING|Raja|king|The king has a crown.|Raja punya mahkota.|🤴
+QUEEN|Ratu|kwiin|The queen is kind.|Ratu itu baik hati.|👸
+ROBOT|Robot|ro-bot|The robot can talk.|Robot itu bisa bicara.|🤖
+CLOWN|Badut|klaun|The clown is funny.|Badutnya lucu.|🤡
+BUSY|Sibuk|bi-zi|Dad is busy.|Ayah sedang sibuk.|📞
+JUDGE|Hakim|jaj|The judge is fair.|Hakim itu adil.|⚖️
+MAIL|Surat|meyl|The postman brings mail.|Tukang pos membawa surat.|✉️
+FARM|Peternakan|farm|Cows live on a farm.|Sapi tinggal di peternakan.|🚜
+TASK|Tugas|task|Finish your task.|Selesaikan tugasmu.|📋
+DIVER|Penyelam|dai-ver|The diver swims deep.|Penyelam berenang di laut dalam.|🤿
+HERO|Pahlawan|hii-ro|You are my hero!|Kamu pahlawanku!|🦸
 #2
 DOCTOR|Dokter|dok-ter|The doctor said I need rest.|Dokter bilang aku perlu istirahat.|🧑‍⚕️
 TEACHER|Guru|tii-cer|My teacher explains things clearly.|Guruku menjelaskan dengan jelas.|🧑‍🏫
@@ -196,26 +226,36 @@ PERFORMANCE|Kinerja|per-for-mens|His performance improved this year.|Kinerjanya 
 SCIENTIST|Ilmuwan|sai-en-tist|The scientist works in a lab.|Ilmuwan itu bekerja di laboratorium.|
 @perasaan|Perasaan|#D9487A
 #1
-HAPPY|Senang|he-pi|I'm happy to see you.|Aku senang bertemu denganmu.|😊
-SAD|Sedih|sed|She looks sad today.|Dia terlihat sedih hari ini.|😢
-ANGRY|Marah|eng-gri|Don't be angry with me.|Jangan marah padaku.|😠
-TIRED|Lelah|tai-erd|I'm tired after work.|Aku lelah sepulang kerja.|😩
-CALM|Tenang|kaam|Stay calm and breathe.|Tetap tenang dan bernapaslah.|😌
-FEAR|Rasa takut|fiir|Fear makes us careful.|Rasa takut membuat kita hati-hati.|
-LOVE|Cinta / sayang|lav|I love my family.|Aku sayang keluargaku.|❤️
-HATE|Benci|heyt|I hate waiting in line.|Aku benci mengantre.|
-PROUD|Bangga|praud|We are proud of you.|Kami bangga padamu.|
-BORED|Bosan|bord|The kids are bored at home.|Anak-anak bosan di rumah.|🥱
-SHY|Pemalu|syai|He is shy around new people.|Dia pemalu di depan orang baru.|
-GLAD|Senang / lega|gled|I'm glad you came.|Aku senang kamu datang.|
-UPSET|Kesal|ap-set|She was upset about the news.|Dia kesal mendengar berita itu.|
-KIND|Baik hati|kaind|Thank you for being so kind.|Terima kasih sudah begitu baik.|
-SORRY|Maaf / menyesal|so-ri|I'm sorry I'm late.|Maaf aku terlambat.|
-MISS|Rindu|mis|I miss my hometown.|Aku rindu kampung halamanku.|
-HOPE|Harapan|houp|Never lose hope.|Jangan pernah kehilangan harapan.|
-CRY|Menangis|krai|The movie made me cry.|Film itu membuatku menangis.|
-SMILE|Senyum|smail|Your smile is beautiful.|Senyummu indah.|😄
-LAUGH|Tertawa|laaf|His jokes always make us laugh.|Leluconnya selalu membuat kami tertawa.|😂
+HAPPY|Senang|he-pi|I am happy.|Aku senang.|😊
+SAD|Sedih|sed|The boy is sad.|Anak itu sedih.|😢
+ANGRY|Marah|eng-gri|Don't be angry.|Jangan marah.|😠
+TIRED|Capek|tai-erd|I am tired.|Aku capek.|😩
+SLEEPY|Mengantuk|slii-pi|I am sleepy.|Aku mengantuk.|😪
+HUNGRY|Lapar|hang-gri|I am hungry.|Aku lapar.|🤤
+FEAR|Rasa takut|fiir|I have no fear.|Aku tidak takut.|😨
+LOVE|Sayang|lav|I love you, Mom.|Aku sayang Ibu.|❤️
+LIKE|Suka|laik|I like cats.|Aku suka kucing.|💕
+SMILE|Tersenyum|smail|Smile, please!|Senyum, ya!|😄
+LAUGH|Tertawa|laaf|We laugh together.|Kami tertawa bersama.|😂
+CRY|Menangis|krai|The baby cries.|Bayinya menangis.|😭
+KIND|Baik hati|kaind|Be kind to friends.|Baiklah pada teman.|🤗
+SHY|Malu|syai|She is shy.|Dia pemalu.|☺️
+BORED|Bosan|bord|I am bored.|Aku bosan.|🥱
+PROUD|Bangga|praud|I am proud of you.|Aku bangga padamu.|🥹
+SORRY|Maaf|so-ri|I am sorry.|Aku minta maaf.|🙏
+THANKS|Terima kasih|thengks|Thanks for the gift!|Terima kasih atas hadiahnya!|💐
+FUN|Seru|fan|The game is fun.|Permainannya seru.|🎉
+GOOD|Bagus|gud|Good job!|Kerja bagus!|👍
+BAD|Buruk|bed|It is a bad day.|Hari ini buruk.|👎
+CALM|Tenang|kaam|Be calm.|Tetaplah tenang.|😌
+GLAD|Senang|gled|I am glad you came.|Aku senang kamu datang.|😀
+WOW|Wah (kagum)|wau|Wow, it is big!|Wah, besar sekali!|😮
+HUG|Memeluk|hag|Give me a hug.|Peluk aku.|🫂
+KISS|Mencium|kis|Mom gives me a kiss.|Ibu menciumku.|😘
+CUTE|Lucu / imut|kyuut|The puppy is cute.|Anak anjing itu lucu.|🥰
+FUNNY|Lucu (bikin tertawa)|fa-ni|The joke is funny.|Leluconnya lucu.|🤪
+UPSET|Kesal|ap-set|He is upset.|Dia kesal.|😤
+HOPE|Berharap|houp|I hope you win.|Aku harap kamu menang.|🤞
 #2
 EXCITED|Bersemangat|ik-sai-ted|I'm excited about the trip.|Aku bersemangat soal perjalanan itu.|🤩
 NERVOUS|Gugup|ner-ves|I feel nervous before exams.|Aku gugup sebelum ujian.|😬
@@ -260,26 +300,36 @@ RELIEVED|Lega|ri-liivd|I'm relieved the exam is over.|Aku lega ujiannya sudah se
 CHEER UP|Semangatlah|ciir ap|Cheer up, tomorrow will be better.|Semangat, besok akan lebih baik.|
 @rumah|Rumah|#1F6FB2
 #1
-DOOR|Pintu|dor|Please close the door.|Tolong tutup pintunya.|🚪
-BED|Tempat tidur|bed|My bed is very soft.|Tempat tidurku sangat empuk.|🛏️
-SOFA|Sofa|sou-fa|The cat sleeps on the sofa.|Kucing tidur di sofa.|🛋️
-LAMP|Lampu|lemp|Turn on the lamp, please.|Tolong nyalakan lampunya.|💡
-ROOF|Atap|ruuf|The roof is leaking.|Atapnya bocor.|
-WALL|Dinding|wol|Hang the picture on the wall.|Gantung fotonya di dinding.|
-CHAIR|Kursi|ceer|Pull up a chair.|Ambil kursi.|🪑
-TABLE|Meja|tey-bel|Dinner is on the table.|Makan malam ada di meja.|
-SINK|Wastafel|singk|The sink is full of dishes.|Wastafel penuh piring kotor.|
-FLOOR|Lantai|flor|The floor is wet.|Lantainya basah.|
-TOWEL|Handuk|tau-el|Hand me a towel, please.|Tolong ambilkan handuk.|
-SOAP|Sabun|soup|Wash your hands with soap.|Cuci tangan pakai sabun.|🧼
-KEY|Kunci|kii|I lost my house key.|Aku kehilangan kunci rumah.|🔑
-FAN|Kipas angin|fen|It's hot, turn on the fan.|Panas, nyalakan kipas anginnya.|
-YARD|Halaman|yard|The kids play in the yard.|Anak-anak bermain di halaman.|
-BROOM|Sapu|bruum|Sweep the floor with a broom.|Sapu lantainya.|🧹
-BATH|Mandi berendam|baath|I take a warm bath at night.|Aku berendam air hangat di malam hari.|🛁
-SHELF|Rak|syelf|Put the books on the shelf.|Taruh bukunya di rak.|
-ROOM|Kamar / ruangan|ruum|My room is upstairs.|Kamarku di lantai atas.|
-HOUSE|Rumah|haus|Their house is near the mosque.|Rumah mereka dekat masjid.|🏠
+HOUSE|Rumah|haus|This is my house.|Ini rumahku.|🏠
+HOME|Rumah (tempat pulang)|houm|Let's go home.|Ayo pulang.|🏡
+ROOM|Kamar|ruum|My room is small.|Kamarku kecil.|
+DOOR|Pintu|dor|Close the door.|Tutup pintunya.|🚪
+BED|Tempat tidur|bed|I go to bed.|Aku pergi tidur.|🛏️
+SOFA|Sofa|sou-fa|Sit on the sofa.|Duduk di sofa.|🛋️
+LAMP|Lampu|lemp|Turn on the lamp.|Nyalakan lampunya.|💡
+CHAIR|Kursi|ceer|This is my chair.|Ini kursiku.|🪑
+TABLE|Meja|tey-bel|The book is on the table.|Bukunya di atas meja.|
+CLOCK|Jam dinding|klok|The clock is on the wall.|Jamnya di dinding.|🕰️
+KEY|Kunci|kii|Where is the key?|Di mana kuncinya?|🔑
+SOAP|Sabun|soup|Wash with soap.|Cuci pakai sabun.|🧼
+TOWEL|Handuk|tau-el|My towel is pink.|Handukku merah muda.|
+BATH|Mandi|baath|I take a bath.|Aku mandi.|🛁
+BROOM|Sapu|bruum|Sweep with a broom.|Menyapu pakai sapu.|🧹
+MOM|Ibu|mom|I love my mom.|Aku sayang ibuku.|👩
+DAD|Ayah|ded|My dad is tall.|Ayahku tinggi.|👨
+BABY|Bayi|bey-bi|The baby is sleeping.|Bayinya sedang tidur.|👶
+SISTER|Saudara perempuan|sis-ter|My sister is ten.|Kakak perempuanku sepuluh tahun.|👧
+FAMILY|Keluarga|fe-mi-li|I love my family.|Aku sayang keluargaku.|👨‍👩‍👧
+UNCLE|Paman|ang-kel|My uncle is funny.|Pamanku lucu.|🧔
+AUNT|Bibi / tante|aant|My aunt can sing.|Tanteku bisa menyanyi.|👩‍🦰
+GIRL|Anak perempuan|gerl|The girl is happy.|Anak perempuan itu senang.|🙋‍♀️
+BOY|Anak laki-laki|boi|The boy can run.|Anak laki-laki itu bisa berlari.|👦
+WALL|Dinding|wol|The wall is white.|Dindingnya putih.|🧱
+ROOF|Atap|ruuf|The cat is on the roof.|Kucingnya di atap.|
+FLOOR|Lantai|flor|The floor is clean.|Lantainya bersih.|
+YARD|Halaman|yard|We play in the yard.|Kami bermain di halaman.|
+FAN|Kipas angin|fen|The fan is on.|Kipasnya menyala.|🌀
+BOX|Kotak|boks|Put the toys in the box.|Taruh mainan di kotak.|📦
 #2
 BEDROOM|Kamar tidur|bed-ruum|The bedroom has a big window.|Kamar tidurnya punya jendela besar.|
 WINDOW|Jendela|win-dou|Open the window for fresh air.|Buka jendela supaya udara segar masuk.|🪟
@@ -324,26 +374,36 @@ BACKYARD|Halaman belakang|bek-yard|We have a mango tree in the backyard.|Kami pu
 FRONT DOOR|Pintu depan|frant dor|Someone is at the front door.|Ada orang di pintu depan.|
 @alam|Alam|#2E8B57
 #1
-TREE|Pohon|trii|This tree is very old.|Pohon ini sangat tua.|🌳
-SEA|Laut|sii|The sea is calm today.|Laut tenang hari ini.|🌊
-LAKE|Danau|leyk|We swam in the lake.|Kami berenang di danau.|
-SAND|Pasir|send|The sand is hot.|Pasirnya panas.|
-ROCK|Batu|rok|Sit on that big rock.|Duduklah di batu besar itu.|🪨
-LEAF|Daun|liif|A leaf fell from the tree.|Sehelai daun jatuh dari pohon.|🍃
-BIRD|Burung|berd|A bird is singing outside.|Seekor burung bernyanyi di luar.|🐦
-FROG|Katak|frog|The frog jumps into the pond.|Katak melompat ke kolam.|🐸
-DUCK|Bebek|dak|The ducks swim in the pond.|Bebek-bebek berenang di kolam.|🦆
-COW|Sapi|kau|The cow eats grass.|Sapi makan rumput.|🐄
-GOAT|Kambing|gout|The goat is on the hill.|Kambing itu ada di bukit.|🐐
-HILL|Bukit|hil|Our village is behind the hill.|Desa kami di balik bukit.|⛰️
-RIVER|Sungai|ri-ver|The river is very clean.|Sungainya sangat bersih.|🏞️
-BEACH|Pantai|biic|Let's go to the beach.|Ayo ke pantai.|🏖️
-GRASS|Rumput|graas|Don't walk on the grass.|Jangan berjalan di atas rumput.|🌿
-SEED|Benih|siid|Plant the seed in the soil.|Tanam benihnya di tanah.|🌱
-SOIL|Tanah|soil|This soil is good for rice.|Tanah ini bagus untuk padi.|
-CAVE|Gua|keyv|Bats live in the cave.|Kelelawar hidup di gua.|
-WAVE|Ombak|weyv|The waves are big today.|Ombaknya besar hari ini.|
-BEE|Lebah|bii|A bee is on the flower.|Seekor lebah hinggap di bunga.|🐝
+CAT|Kucing|ket|My cat is white.|Kucingku putih.|🐱
+DOG|Anjing|dog|The dog can run.|Anjing itu bisa berlari.|🐶
+BIRD|Burung|berd|The bird can sing.|Burung itu bisa bernyanyi.|🐦
+COW|Sapi|kau|The cow says moo.|Sapi berbunyi moo.|🐄
+GOAT|Kambing|gout|The goat eats grass.|Kambing makan rumput.|🐐
+DUCK|Bebek|dak|The duck can swim.|Bebek bisa berenang.|🦆
+FROG|Katak|frog|The frog is green.|Kataknya hijau.|🐸
+BEE|Lebah|bii|The bee is small.|Lebahnya kecil.|🐝
+ANT|Semut|ent|An ant is tiny.|Semut itu sangat kecil.|🐜
+LION|Singa|lai-en|The lion is strong.|Singanya kuat.|🦁
+TIGER|Harimau|tai-ger|The tiger is orange.|Harimaunya oranye.|🐯
+BEAR|Beruang|beer|The bear is big.|Beruangnya besar.|🐻
+HORSE|Kuda|hors|The horse runs fast.|Kudanya berlari cepat.|🐴
+SHEEP|Domba|syiip|The sheep is white.|Dombanya putih.|🐑
+SNAKE|Ular|sneyk|The snake is long.|Ularnya panjang.|🐍
+ZEBRA|Zebra|zii-bra|The zebra has stripes.|Zebra punya belang.|🦓
+MOUSE|Tikus|maus|The mouse is small.|Tikusnya kecil.|🐭
+OWL|Burung hantu|aul|The owl can see at night.|Burung hantu bisa melihat di malam hari.|🦉
+CRAB|Kepiting|kreb|The crab walks sideways.|Kepiting berjalan menyamping.|🦀
+SHARK|Hiu|syark|The shark lives in the sea.|Hiu hidup di laut.|🦈
+TREE|Pohon|trii|The tree is tall.|Pohonnya tinggi.|🌳
+LEAF|Daun|liif|A leaf falls down.|Sehelai daun jatuh.|🍃
+ROSE|Mawar|rouz|The rose is red.|Mawarnya merah.|🌹
+SEA|Laut|sii|The sea is blue.|Lautnya biru.|🌊
+SAND|Pasir|send|I play in the sand.|Aku bermain pasir.|🏖️
+ROCK|Batu|rok|The rock is hard.|Batunya keras.|🪨
+HILL|Bukit|hil|We walk up the hill.|Kami berjalan naik bukit.|⛰️
+RIVER|Sungai|ri-ver|The river is long.|Sungainya panjang.|🏞️
+LAKE|Danau|leyk|Ducks swim in the lake.|Bebek berenang di danau.|
+GRASS|Rumput|graas|The grass is green.|Rumputnya hijau.|🌿
 #2
 FOREST|Hutan|fo-rest|Tigers live in the forest.|Harimau hidup di hutan.|🌲
 MOUNTAIN|Gunung|maun-ten|We climbed the mountain.|Kami mendaki gunung.|🏔️
@@ -388,26 +448,36 @@ KOMODO DRAGON|Komodo|ko-mou-do dre-gen|The Komodo dragon lives in East Nusa Teng
 SHOOTING STAR|Bintang jatuh|syuu-ting star|Make a wish on a shooting star.|Buat permohonan saat ada bintang jatuh.|🌠
 @kesehatan|Kesehatan|#E5484D
 #1
-SICK|Sakit|sik|I feel sick today.|Aku merasa sakit hari ini.|🤒
-PAIN|Nyeri|peyn|I have pain in my back.|Punggungku nyeri.|
-COUGH|Batuk|kof|He has a bad cough.|Batuknya parah.|
-FLU|Flu|fluu|I caught the flu.|Aku terkena flu.|
-PILL|Pil|pil|Take one pill after meals.|Minum satu pil setelah makan.|💊
-BLOOD|Darah|blad|They checked my blood.|Mereka memeriksa darahku.|🩸
-HEART|Jantung|hart|Exercise is good for your heart.|Olahraga bagus untuk jantung.|🫀
-HEAD|Kepala|hed|My head hurts.|Kepalaku sakit.|
-HAND|Tangan|hend|Wash your hands often.|Sering-seringlah cuci tangan.|✋
-FOOT|Telapak kaki|fut|My foot is swollen.|Kakiku bengkak.|🦶
-TEETH|Gigi|tiith|Brush your teeth twice a day.|Sikat gigimu dua kali sehari.|🦷
-EYE|Mata|ai|Something is in my eye.|Ada sesuatu di mataku.|👁️
-EAR|Telinga|iir|My ear hurts.|Telingaku sakit.|👂
-NOSE|Hidung|nouz|My nose is runny.|Hidungku meler.|👃
-REST|Istirahat|rest|You need more rest.|Kamu perlu lebih banyak istirahat.|
-SLEEP|Tidur|sliip|Sleep eight hours a night.|Tidurlah delapan jam semalam.|😴
-DRINK|Minum|dringk|Drink more water.|Minum lebih banyak air.|
-FEVER|Demam|fii-ver|The baby has a fever.|Bayinya demam.|
-SKIN|Kulit|skin|Use sunscreen to protect your skin.|Pakai tabir surya untuk melindungi kulitmu.|
-BONE|Tulang|boun|Milk makes your bones strong.|Susu membuat tulangmu kuat.|🦴
+HEAD|Kepala|hed|Touch your head.|Sentuh kepalamu.|🙆
+HAIR|Rambut|heer|Her hair is long.|Rambutnya panjang.|💇
+EYE|Mata|ai|Close your eyes.|Tutup matamu.|👁️
+EAR|Telinga|iir|I hear with my ears.|Aku mendengar dengan telinga.|👂
+NOSE|Hidung|nouz|I smell with my nose.|Aku mencium bau dengan hidung.|👃
+MOUTH|Mulut|mauth|Open your mouth.|Buka mulutmu.|👄
+TEETH|Gigi|tiith|Brush your teeth.|Sikat gigimu.|🦷
+HAND|Tangan|hend|Raise your hand.|Angkat tanganmu.|✋
+ARM|Lengan|arm|My arm is strong.|Lenganku kuat.|💪
+LEG|Kaki|leg|I have two legs.|Aku punya dua kaki.|🦵
+FOOT|Telapak kaki|fut|My foot is small.|Telapak kakiku kecil.|🦶
+KNEE|Lutut|nii|I hurt my knee.|Lututku sakit.|🩹
+NECK|Leher|nek|The giraffe has a long neck.|Jerapah punya leher panjang.|🦒
+BACK|Punggung|bek|My back hurts.|Punggungku sakit.|
+FACE|Wajah|feys|Wash your face.|Cuci wajahmu.|🙂
+BODY|Tubuh|bo-di|Keep your body clean.|Jaga tubuhmu tetap bersih.|🧍
+SICK|Sakit|sik|I am sick today.|Hari ini aku sakit.|🤒
+COUGH|Batuk|kof|Cover your mouth when you cough.|Tutup mulut saat batuk.|😷
+FLU|Flu|fluu|I have the flu.|Aku terkena flu.|🤧
+PILL|Pil obat|pil|Take one pill.|Minum satu pil.|💊
+FEVER|Demam|fii-ver|He has a fever.|Dia demam.|🌡️
+BONE|Tulang|boun|Milk is good for bones.|Susu bagus untuk tulang.|🦴
+HEART|Jantung|hart|My heart beats fast.|Jantungku berdebar cepat.|🫀
+BLOOD|Darah|blad|Blood is red.|Darah berwarna merah.|🩸
+REST|Istirahat|rest|You need to rest.|Kamu perlu istirahat.|🛌
+SLEEP|Tidur|sliip|Sleep early.|Tidurlah lebih awal.|😴
+DRINK|Minum|dringk|Drink water.|Minum air putih.|🚰
+WASH|Mencuci|wosy|Wash your hands.|Cuci tanganmu.|🫧
+CLEAN|Bersih|kliin|My hands are clean.|Tanganku bersih.|✨
+SKIN|Kulit|skin|My skin is soft.|Kulitku lembut.|
 #2
 HOSPITAL|Rumah sakit|hos-pi-tel|She works at the hospital.|Dia bekerja di rumah sakit.|🏥
 MEDICINE|Obat|me-di-sin|Take this medicine twice a day.|Minum obat ini dua kali sehari.|
@@ -452,26 +522,36 @@ PAINKILLER|Obat pereda nyeri|peyn-ki-ler|Take a painkiller for the headache.|Min
 STETHOSCOPE|Stetoskop|ste-the-skoup|The doctor uses a stethoscope.|Dokter memakai stetoskop.|🩺
 @belanja|Belanja|#C2410C
 #1
-SHOP|Toko|syop|The shop opens at nine.|Tokonya buka jam sembilan.|🏪
-BUY|Membeli|bai|I want to buy a new phone.|Aku ingin membeli ponsel baru.|
-SELL|Menjual|sel|They sell fresh fruit.|Mereka menjual buah segar.|
-PAY|Membayar|pey|Can I pay by card?|Bisakah aku bayar pakai kartu?|
-CASH|Uang tunai|kesy|I only have cash.|Aku cuma punya uang tunai.|💵
-COIN|Koin|koin|I need a coin for the machine.|Aku butuh koin untuk mesin itu.|🪙
-SALE|Obral / diskon|seyl|Shoes are on sale today.|Sepatu sedang diskon hari ini.|🏷️
-SHOES|Sepatu|syuuz|These shoes are comfortable.|Sepatu ini nyaman.|👟
-SHIRT|Kemeja|syert|I bought a white shirt.|Aku membeli kemeja putih.|👕
-DRESS|Gaun|dres|She wears a red dress.|Dia memakai gaun merah.|👗
-HAT|Topi|het|This hat is too small.|Topi ini terlalu kecil.|🧢
-SIZE|Ukuran|saiz|What size do you wear?|Kamu pakai ukuran berapa?|
-PRICE|Harga|prais|The price is too high.|Harganya terlalu mahal.|
-CHEAP|Murah|ciip|This market is cheap.|Pasar ini murah.|
-FREE|Gratis|frii|The second one is free.|Yang kedua gratis.|🆓
-CART|Troli belanja|kart|Push the cart, please.|Tolong dorong trolinya.|🛒
-GIFT|Hadiah|gift|This is a gift for you.|Ini hadiah untukmu.|🎁
-BILL|Tagihan|bil|Can I have the bill?|Boleh minta tagihannya?|
-RING|Cincin|ring|She bought a gold ring.|Dia membeli cincin emas.|💍
-SOCKS|Kaus kaki|soks|I need new socks.|Aku butuh kaus kaki baru.|🧦
+SHOP|Toko|syop|The shop is open.|Tokonya buka.|🏪
+BUY|Membeli|bai|I buy a toy.|Aku membeli mainan.|🛍️
+PAY|Membayar|pey|Mom pays at the shop.|Ibu membayar di toko.|💳
+MONEY|Uang|ma-ni|I save my money.|Aku menabung uangku.|💰
+COIN|Koin|koin|I have a coin.|Aku punya koin.|🪙
+SHIRT|Baju / kemeja|syert|My shirt is white.|Bajuku putih.|👕
+DRESS|Gaun|dres|Her dress is pink.|Gaunnya merah muda.|👗
+SKIRT|Rok|skert|She has a blue skirt.|Dia punya rok biru.|
+PANTS|Celana|pents|My pants are long.|Celanaku panjang.|👖
+SHOES|Sepatu|syuuz|Put on your shoes.|Pakai sepatumu.|👟
+SOCKS|Kaus kaki|soks|My socks are red.|Kaus kakiku merah.|🧦
+HAT|Topi|het|Wear a hat.|Pakai topi.|👒
+CAP|Topi pet|kep|He wears a cap.|Dia memakai topi pet.|🧢
+COAT|Mantel|kout|It is cold, wear a coat.|Dingin, pakai mantel.|🧥
+RING|Cincin|ring|The ring is gold.|Cincinnya emas.|💍
+WATCH|Jam tangan|woc|My watch is new.|Jam tanganku baru.|⌚
+GIFT|Hadiah|gift|This gift is for you.|Hadiah ini untukmu.|🎁
+TOY|Mainan|toi|I have a new toy.|Aku punya mainan baru.|🧸
+DOLL|Boneka|dol|The doll is pretty.|Bonekanya cantik.|🪆
+GLOVE|Sarung tangan|glav|I wear a glove.|Aku memakai sarung tangan.|🧤
+RED|Merah|red|My bag is red.|Tasku merah.|🟥
+BLUE|Biru|bluu|The sky is blue.|Langitnya biru.|🟦
+GREEN|Hijau|griin|The leaf is green.|Daunnya hijau.|🟩
+PINK|Merah muda|pingk|I like pink.|Aku suka merah muda.|🩷
+BLACK|Hitam|blek|My cat is black.|Kucingku hitam.|⬛
+WHITE|Putih|wait|Snow is white.|Salju berwarna putih.|⬜
+BROWN|Cokelat|braun|The bear is brown.|Beruangnya cokelat.|🟫
+GRAY|Abu-abu|grey|The mouse is gray.|Tikusnya abu-abu.|🩶
+YELLOW|Kuning|ye-lou|The sun is yellow.|Mataharinya kuning.|🟨
+ORANGE|Oranye / jeruk|o-renj|I like orange juice.|Aku suka jus jeruk.|🟧
 #2
 MARKET|Pasar|mar-ket|I go to the market every Sunday.|Aku ke pasar setiap Minggu.|
 WALLET|Dompet|wo-let|I left my wallet at home.|Dompetku tertinggal di rumah.|👛
@@ -516,26 +596,36 @@ SHOPKEEPER|Pemilik toko|syop-kii-per|The shopkeeper gave me a discount.|Pemilik 
 MEMBERSHIP CARD|Kartu anggota|mem-ber-syip kard|Show your membership card for points.|Tunjukkan kartu anggotamu untuk poin.|
 @sekolah|Sekolah & Kantor|#B88A00
 #1
-BOOK|Buku|buk|I read a book every week.|Aku membaca buku setiap minggu.|📖
-PEN|Pulpen|pen|Can I borrow your pen?|Boleh pinjam pulpenmu?|🖊️
-DESK|Meja kerja|desk|My desk is near the window.|Mejaku dekat jendela.|
-TEST|Ujian|test|We have a test tomorrow.|Kami ada ujian besok.|
-CLASS|Kelas|klaas|Class starts at seven.|Kelas dimulai jam tujuh.|
-FILE|Berkas|fail|Save the file before you close it.|Simpan berkasnya sebelum ditutup.|📁
-NOTE|Catatan|nout|I wrote a note for you.|Aku menulis catatan untukmu.|🗒️
-RULER|Penggaris|ruu-ler|Draw a line with a ruler.|Gambar garis dengan penggaris.|📏
-GLUE|Lem|gluu|Use glue to stick the paper.|Pakai lem untuk menempel kertasnya.|
-PAPER|Kertas|pey-per|I need more paper.|Aku butuh kertas lagi.|📄
-BOARD|Papan|bord|The teacher writes on the board.|Guru menulis di papan.|
-MATH|Matematika|meth|Math is my favorite subject.|Matematika adalah pelajaran favoritku.|➗
-READ|Membaca|riid|I like to read at night.|Aku suka membaca di malam hari.|
-WRITE|Menulis|rait|Write your name here.|Tulis namamu di sini.|✍️
-LEARN|Belajar|lern|We learn English every day.|Kami belajar bahasa Inggris setiap hari.|
-EMAIL|Surel|ii-meyl|Send me an email.|Kirimi aku surel.|📧
-PRINT|Mencetak|print|Please print this page.|Tolong cetak halaman ini.|🖨️
-STAMP|Stempel / perangko|stemp|The letter needs a stamp.|Suratnya perlu perangko.|
-BREAK|Istirahat|breyk|Let's take a short break.|Ayo istirahat sebentar.|
-GRADE|Nilai|greyd|She got a good grade.|Dia dapat nilai bagus.|
+BOOK|Buku|buk|Open your book.|Buka bukumu.|📖
+PEN|Pulpen|pen|I write with a pen.|Aku menulis dengan pulpen.|🖊️
+DESK|Meja belajar|desk|Sit at your desk.|Duduk di mejamu.|
+CLASS|Kelas|klaas|My class is big.|Kelasku besar.|🧑‍🏫
+SCHOOL|Sekolah|skuul|I go to school.|Aku pergi ke sekolah.|🏫
+TEST|Ulangan|test|I study for the test.|Aku belajar untuk ulangan.|📝
+RULER|Penggaris|ruu-ler|Draw a line with a ruler.|Gambar garis pakai penggaris.|📏
+GLUE|Lem|gluu|Use the glue.|Pakai lemnya.|
+PAPER|Kertas|pey-per|Fold the paper.|Lipat kertasnya.|📄
+CRAYON|Krayon|krey-on|I color with a crayon.|Aku mewarnai dengan krayon.|🖍️
+READ|Membaca|riid|I can read.|Aku bisa membaca.|📚
+WRITE|Menulis|rait|Write your name.|Tulis namamu.|✍️
+DRAW|Menggambar|dro|I draw a cat.|Aku menggambar kucing.|🎨
+COUNT|Menghitung|kaunt|Count to ten.|Hitung sampai sepuluh.|🔢
+ONE|Satu|wan|I have one pen.|Aku punya satu pulpen.|1️⃣
+TWO|Dua|tuu|I have two eyes.|Aku punya dua mata.|2️⃣
+THREE|Tiga|thrii|Three little cats.|Tiga kucing kecil.|3️⃣
+FOUR|Empat|for|A cat has four legs.|Kucing punya empat kaki.|4️⃣
+FIVE|Lima|faiv|I have five fingers.|Aku punya lima jari.|5️⃣
+SIX|Enam|siks|Six balls in a box.|Enam bola di dalam kotak.|6️⃣
+SEVEN|Tujuh|se-ven|I wake up at seven.|Aku bangun jam tujuh.|7️⃣
+EIGHT|Delapan|eyt|A spider has eight legs.|Laba-laba punya delapan kaki.|8️⃣
+NINE|Sembilan|nain|I am nine.|Umurku sembilan tahun.|9️⃣
+TEN|Sepuluh|ten|I have ten toes.|Aku punya sepuluh jari kaki.|🔟
+MATH|Matematika|meth|I like math.|Aku suka matematika.|➕
+LEARN|Belajar|lern|We learn English.|Kami belajar bahasa Inggris.|🧠
+BELL|Bel|bel|The bell rings.|Belnya berbunyi.|🔔
+FRIEND|Teman|frend|She is my friend.|Dia temanku.|🧑‍🤝‍🧑
+MUSIC|Musik|myuu-zik|We sing in music class.|Kami bernyanyi di kelas musik.|🎼
+BOARD|Papan tulis|bord|Look at the board.|Lihat papan tulis.|
 #2
 OFFICE|Kantor|o-fis|Our office is on the fifth floor.|Kantor kami di lantai lima.|🏢
 STUDENT|Siswa|stuu-dent|Every student needs a uniform.|Setiap siswa perlu seragam.|
@@ -580,26 +670,36 @@ PHOTOCOPY|Fotokopi|fou-tou-ko-pi|Make a photocopy of your ID.|Buat fotokopi kart
 HIGHLIGHTER|Stabilo|hai-lai-ter|Mark the key points with a highlighter.|Tandai poin penting dengan stabilo.|🖍️
 @olahraga|Olahraga & Hobi|#0E7C86
 #1
-BALL|Bola|bol|Kick the ball!|Tendang bolanya!|⚽
-RUN|Berlari|ran|I run every morning.|Aku berlari setiap pagi.|🏃
-SWIM|Berenang|swim|Can you swim?|Kamu bisa berenang?|🏊
-GAME|Permainan|geym|Let's play a game.|Ayo main sebuah permainan.|🎮
-GOAL|Gol|goul|What a great goal!|Gol yang hebat!|🥅
-JUMP|Melompat|jamp|How high can you jump?|Seberapa tinggi kamu bisa melompat?|
-DANCE|Menari|dens|She loves to dance.|Dia suka menari.|💃
-SING|Bernyanyi|sing|We sing together at karaoke.|Kami bernyanyi bersama di karaoke.|🎤
-DRAW|Menggambar|dro|My son likes to draw animals.|Anakku suka menggambar hewan.|🎨
-CHESS|Catur|ces|Grandpa taught me chess.|Kakek mengajariku catur.|♟️
-YOGA|Yoga|yo-ga|I do yoga on weekends.|Aku beryoga di akhir pekan.|🧘
-WIN|Menang|win|Our team will win!|Tim kami akan menang!|🏆
-LOSE|Kalah|luuz|It's okay to lose sometimes.|Tidak apa-apa kalah sesekali.|
-NET|Jaring|net|The ball hit the net.|Bolanya mengenai jaring.|
-SCORE|Skor|skor|What's the score now?|Berapa skornya sekarang?|
-COACH|Pelatih|kouc|The coach is very strict.|Pelatihnya sangat tegas.|
-MATCH|Pertandingan|mec|The match starts at eight.|Pertandingan mulai jam delapan.|
-SONG|Lagu|song|This song is very popular.|Lagu ini sangat populer.|🎵
-FILM|Film|film|Let's watch a film tonight.|Ayo nonton film malam ini.|🎬
-KITE|Layang-layang|kait|The kids fly a kite.|Anak-anak menerbangkan layang-layang.|🪁
+BALL|Bola|bol|Kick the ball.|Tendang bolanya.|⚽
+RUN|Berlari|ran|I can run fast.|Aku bisa berlari cepat.|🏃
+SWIM|Berenang|swim|Fish can swim.|Ikan bisa berenang.|🏊
+JUMP|Melompat|jamp|Jump up high!|Lompat yang tinggi!|🦘
+WALK|Berjalan|wok|We walk to school.|Kami berjalan ke sekolah.|🚶
+PLAY|Bermain|pley|Let's play!|Ayo bermain!|🙌
+GAME|Permainan|geym|This game is fun.|Permainan ini seru.|🎮
+DANCE|Menari|dens|She can dance.|Dia bisa menari.|💃
+SING|Bernyanyi|sing|Let's sing a song.|Ayo menyanyikan lagu.|🎤
+SONG|Lagu|song|I like this song.|Aku suka lagu ini.|🎵
+KITE|Layang-layang|kait|My kite flies high.|Layang-layangku terbang tinggi.|🪁
+WIN|Menang|win|We win!|Kami menang!|🏆
+GOAL|Gol|goul|Goal!|Gol!|🥅
+BAT|Pemukul|bet|Hit the ball with a bat.|Pukul bolanya dengan pemukul.|🏏
+SKATE|Berseluncur|skeyt|I can skate.|Aku bisa berseluncur.|⛸️
+CHESS|Catur|ces|Let's play chess.|Ayo main catur.|♟️
+DRUM|Drum|dram|Beat the drum.|Pukul drumnya.|🥁
+PIANO|Piano|pi-e-no|She plays the piano.|Dia bermain piano.|🎹
+FLUTE|Seruling|fluut|He plays the flute.|Dia bermain seruling.|🪈
+SLIDE|Perosotan|slaid|I go down the slide.|Aku meluncur di perosotan.|🛝
+SWING|Ayunan|swing|Push me on the swing.|Dorong aku di ayunan.|
+HIDE|Bersembunyi|haid|Let's play hide and seek.|Ayo main petak umpet.|🙈
+CLIMB|Memanjat|klaim|Cats can climb.|Kucing bisa memanjat.|🧗
+KICK|Menendang|kik|Kick it to me!|Tendang ke aku!|🦵
+THROW|Melempar|throu|Throw the ball.|Lempar bolanya.|🤾
+CATCH|Menangkap|kec|Catch the ball!|Tangkap bolanya!|🫴
+FILM|Film|film|We watch a film.|Kami menonton film.|🎬
+PARTY|Pesta|par-ti|Come to my party.|Datanglah ke pestaku.|🥳
+MEDAL|Medali|me-del|She wins a medal.|Dia memenangkan medali.|🏅
+RACE|Lomba lari|reys|Let's have a race.|Ayo kita lomba lari.|🏁
 #2
 FOOTBALL|Sepak bola|fut-bol|Football is popular in Indonesia.|Sepak bola populer di Indonesia.|⚽
 TENNIS|Tenis|te-nis|We play tennis on Saturday.|Kami main tenis hari Sabtu.|🎾
@@ -644,26 +744,36 @@ FINISH LINE|Garis finis|fi-nisy lain|She crossed the finish line first.|Dia mele
 BOARD GAME|Permainan papan|bord geym|We play a board game every Friday night.|Kami main permainan papan setiap Jumat malam.|🎲
 @cuaca|Cuaca & Waktu|#3BA3E8
 #1
-SUN|Matahari|san|The sun is very bright.|Mataharinya sangat terik.|☀️
-RAIN|Hujan|reyn|It's going to rain.|Sebentar lagi hujan.|🌧️
-WIND|Angin|wind|The wind is strong today.|Anginnya kencang hari ini.|💨
-SNOW|Salju|snou|Have you ever seen snow?|Pernahkah kamu melihat salju?|❄️
-HOT|Panas|hot|Jakarta is hot today.|Jakarta panas hari ini.|🥵
-COLD|Dingin|kould|The water is very cold.|Airnya sangat dingin.|🥶
-WARM|Hangat|worm|Drink something warm.|Minumlah sesuatu yang hangat.|
-SKY|Langit|skai|The sky is clear tonight.|Langitnya cerah malam ini.|
-MOON|Bulan|muun|The moon looks big tonight.|Bulan terlihat besar malam ini.|🌙
-STAR|Bintang|star|Look at all the stars!|Lihat semua bintang itu!|⭐
-CLOUD|Awan|klaud|That cloud looks like a rabbit.|Awan itu mirip kelinci.|☁️
-DAY|Hari|dey|Have a nice day!|Semoga harimu menyenangkan!|
-WEEK|Minggu (pekan)|wiik|I go to the gym twice a week.|Aku ke gym dua kali seminggu.|
-MONTH|Bulan (kalender)|manth|My birthday is next month.|Ulang tahunku bulan depan.|📅
-YEAR|Tahun|yiir|Happy New Year!|Selamat Tahun Baru!|🎆
-HOUR|Jam (durasi)|aur|The movie is two hours long.|Filmnya berdurasi dua jam.|
-NOON|Tengah hari|nuun|Let's meet at noon.|Ayo bertemu tengah hari.|
-NIGHT|Malam|nait|Good night, sleep well.|Selamat malam, tidur nyenyak.|🌃
+SUN|Matahari|san|The sun is hot.|Mataharinya panas.|☀️
+RAIN|Hujan|reyn|I like the rain.|Aku suka hujan.|🌧️
+WIND|Angin|wind|The wind is cool.|Anginnya sejuk.|🌬️
+SNOW|Salju|snou|Snow is cold.|Salju itu dingin.|❄️
+CLOUD|Awan|klaud|The cloud is white.|Awannya putih.|☁️
 STORM|Badai|storm|A storm is coming.|Badai akan datang.|⛈️
-WET|Basah|wet|My shoes are wet from the rain.|Sepatuku basah kena hujan.|
+SKY|Langit|skai|Look at the sky!|Lihat langit!|🌌
+STAR|Bintang|star|I see a star.|Aku melihat bintang.|⭐
+MOON|Bulan|muun|The moon is round.|Bulannya bulat.|🌙
+HOT|Panas|hot|It is hot today.|Hari ini panas.|🥵
+COLD|Dingin|kould|The water is cold.|Airnya dingin.|🥶
+WARM|Hangat|worm|The milk is warm.|Susunya hangat.|
+WET|Basah|wet|My shoes are wet.|Sepatuku basah.|💦
+DRY|Kering|drai|My shirt is dry.|Bajuku kering.|
+SUNNY|Cerah|sa-ni|It is sunny today.|Hari ini cerah.|🌤️
+DAY|Hari|dey|Have a nice day!|Semoga harimu menyenangkan!|🌞
+NIGHT|Malam|nait|Good night!|Selamat malam!|🌃
+WEEK|Minggu (pekan)|wiik|See you next week!|Sampai jumpa minggu depan!|
+YEAR|Tahun|yiir|Happy New Year!|Selamat Tahun Baru!|🎆
+TIME|Waktu|taim|What time is it?|Jam berapa sekarang?|⏰
+NOON|Tengah hari|nuun|We eat lunch at noon.|Kami makan siang tengah hari.|🕛
+TODAY|Hari ini|tu-dey|Today is Monday.|Hari ini hari Senin.|
+MONDAY|Senin|man-dey|School starts on Monday.|Sekolah dimulai hari Senin.|
+FRIDAY|Jumat|frai-dey|Friday is fun.|Hari Jumat itu seru.|
+SUNDAY|Minggu (hari)|san-dey|We rest on Sunday.|Kami istirahat hari Minggu.|
+EARLY|Pagi-pagi|er-li|I wake up early.|Aku bangun pagi-pagi.|🐓
+LATE|Terlambat|leyt|Don't be late.|Jangan terlambat.|⏳
+ICE|Es|ais|I like ice cream.|Aku suka es krim.|🧊
+FOG|Kabut|fog|There is fog on the hill.|Ada kabut di bukit.|🌫️
+NOW|Sekarang|nau|Do it now!|Lakukan sekarang!|
 #2
 WEATHER|Cuaca|we-ther|The weather is nice today.|Cuacanya bagus hari ini.|
 SUNSET|Matahari terbenam|san-set|Let's watch the sunset.|Ayo menonton matahari terbenam.|🌇
@@ -708,26 +818,36 @@ LEAP YEAR|Tahun kabisat|liip yiir|February has 29 days in a leap year.|Februari 
 OVERCAST|Mendung|ou-ver-kaast|The sky is overcast this morning.|Langit mendung pagi ini.|
 @kota|Kota|#5C6B7A
 #1
-CITY|Kota|si-ti|Jakarta is a big city.|Jakarta adalah kota besar.|🏙️
-TOWN|Kota kecil|taun|I grew up in a small town.|Aku tumbuh di kota kecil.|
-PARK|Taman|park|Let's walk in the park.|Ayo jalan-jalan di taman.|
-BANK|Bank|bengk|The bank closes at three.|Bank tutup jam tiga.|🏦
-ZOO|Kebun binatang|zuu|We saw tigers at the zoo.|Kami melihat harimau di kebun binatang.|🦁
-CAFE|Kafe|ke-fey|Let's meet at the cafe.|Ayo bertemu di kafe.|☕
-LANE|Gang / lajur|leyn|Our house is in a small lane.|Rumah kami di gang kecil.|
-TOWER|Menara|tau-er|The tower is 100 meters tall.|Menara itu setinggi 100 meter.|🗼
-PLAZA|Alun-alun|pla-za|The plaza is full of food stalls.|Alun-alun penuh warung makan.|
-SIGN|Papan tanda|sain|Read the sign carefully.|Baca papan tandanya dengan teliti.|🪧
+CITY|Kota|si-ti|The city is big.|Kotanya besar.|🏙️
+TOWN|Kota kecil|taun|I live in a small town.|Aku tinggal di kota kecil.|🏘️
+PARK|Taman|park|We play in the park.|Kami bermain di taman.|🌳
+ZOO|Kebun binatang|zuu|I see a lion at the zoo.|Aku melihat singa di kebun binatang.|🦁
+BANK|Bank|bengk|Dad goes to the bank.|Ayah pergi ke bank.|🏦
+CAFE|Kafe|ke-fey|We eat at a cafe.|Kami makan di kafe.|🧁
 STOP|Berhenti|stop|Stop at the red light.|Berhenti saat lampu merah.|🛑
-LEFT|Kiri|left|Turn left at the bank.|Belok kiri di bank.|⬅️
-RIGHT|Kanan|rait|The mosque is on your right.|Masjidnya ada di sebelah kananmu.|➡️
-NEAR|Dekat|niir|The school is near my house.|Sekolahnya dekat rumahku.|
-FAR|Jauh|far|Is the airport far from here?|Apakah bandara jauh dari sini?|
-BLOCK|Blok|blok|Walk two blocks and turn right.|Jalan dua blok lalu belok kanan.|
-POST|Pos (surat)|poust|The letter came by post.|Suratnya datang lewat pos.|📮
-CROWD|Kerumunan|kraud|There is a big crowd at the station.|Ada kerumunan besar di stasiun.|
-NOISE|Kebisingan|noiz|I can't sleep with all this noise.|Aku tidak bisa tidur dengan kebisingan ini.|
-MAYOR|Wali kota|mey-er|The mayor opened the new park.|Wali kota meresmikan taman baru.|
+LEFT|Kiri|left|Turn left.|Belok kiri.|⬅️
+RIGHT|Kanan|rait|Turn right.|Belok kanan.|➡️
+NEAR|Dekat|niir|The park is near.|Tamannya dekat.|
+FAR|Jauh|far|The beach is far.|Pantainya jauh.|
+TOWER|Menara|tau-er|Look at the tower!|Lihat menara itu!|🗼
+SIGN|Rambu|sain|Look at the sign.|Lihat rambunya.|🪧
+COP|Polisi|kop|The cop helps people.|Polisi menolong orang.|👮
+FIRE|Api|fai-er|Fire is hot.|Api itu panas.|🔥
+LIGHT|Lampu / cahaya|lait|The light is green.|Lampunya hijau.|🚥
+MALL|Mal|mol|We go to the mall.|Kami pergi ke mal.|🏬
+CROSS|Menyeberang|kros|Cross the road carefully.|Menyeberanglah dengan hati-hati.|🚸
+NOISY|Bising|noi-zi|The city is noisy.|Kotanya bising.|📢
+QUIET|Tenang / sepi|kwai-et|The library is quiet.|Perpustakaannya tenang.|🤫
+CROWD|Keramaian|kraud|There is a big crowd.|Ada keramaian besar.|👥
+PLACE|Tempat|pleys|This is a nice place.|Ini tempat yang bagus.|📍
+MAYOR|Wali kota|mey-er|The mayor visits our school.|Wali kota mengunjungi sekolah kami.|
+GYM|Tempat olahraga|jim|Dad goes to the gym.|Ayah pergi ke tempat olahraga.|🏋️
+POST|Pos (surat)|poust|Send a letter by post.|Kirim surat lewat pos.|📮
+BLOCK|Blok|blok|I live on this block.|Aku tinggal di blok ini.|
+PEOPLE|Orang-orang|pii-pel|Many people live here.|Banyak orang tinggal di sini.|👨‍👩‍👦
+TALL|Tinggi|tol|The building is tall.|Gedungnya tinggi.|🏢
+LOST|Tersesat|lost|I am lost.|Aku tersesat.|🧭
+EXIT|Pintu keluar|ek-sit|Where is the exit?|Di mana pintu keluarnya?|🚪
 #2
 STREET|Jalan|striit|This street is always busy.|Jalan ini selalu ramai.|
 MUSEUM|Museum|myu-zii-em|The museum is closed on Monday.|Museumnya tutup hari Senin.|🏛️
