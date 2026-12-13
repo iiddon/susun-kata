@@ -1,0 +1,16 @@
+{
+  "name": "Susun Kata – Belajar Bahasa Inggris",
+  "short_name": "Susun Kata",
+  "description": "Game edukasi bahasa Inggris: pelajari kata, dengarkan, lalu susun hurufnya.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#FFF4E0",
+  "theme_color": "#FF7A59",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

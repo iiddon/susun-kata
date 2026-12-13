@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#FF7A59"/>
+  <circle cx="420" cy="96" r="40" fill="#FFD166" opacity=".9"/>
+  <g font-family="Fredoka, Arial Rounded MT Bold, Arial, sans-serif" font-weight="700" font-size="150" text-anchor="middle">
+    <rect x="64" y="150" width="120" height="140" rx="30" fill="#FFFFFF"/>
+    <rect x="196" y="150" width="120" height="140" rx="30" fill="#FFFFFF"/>
+    <rect x="328" y="150" width="120" height="140" rx="30" fill="#FFFFFF"/>
+    <text x="124" y="270" fill="#2B2D42">A</text>
+    <text x="256" y="270" fill="#2B2D42">B</text>
+    <text x="388" y="270" fill="#2B2D42">C</text>
+    <rect x="110" y="330" width="120" height="124" rx="30" fill="#FFD166" transform="rotate(-8 170 392)"/>
+    <text x="170" y="440" fill="#2B2D42" font-size="128" transform="rotate(-8 170 392)">K</text>
+  </g>
+  <g transform="translate(300 336)">
+    <circle cx="60" cy="60" r="60" fill="#3BB273"/>
+    <path d="M38 50h14l16-14v48L52 70H38z" fill="#fff"/>
+    <path d="M78 48a16 16 0 0 1 0 24" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
